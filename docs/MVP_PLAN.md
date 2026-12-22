@@ -53,7 +53,7 @@ _Last updated: 2026-10-29_
   interface; add admin editing of curated data with change history.
 - Automated event schedule ingestion (today: hand-curated, sourced `EVENTS`), event-specific prices.
 - Verify lot entrances so more lots get turn-by-turn directions.
-- Collect lot-specific prices and documented exit routing (official lot maps, sheriff plans, field checks). Today only 2 lots have lot-specific prices and none have documented exit routing, which limits how much cost and direction can personalise rankings.
+- Collect lot-specific prices and documented exit routing (official lot maps, sheriff plans, field checks). As of 2026-12-21, 8 Highmark lots have a lot-specific car price and none have documented exit routing, which limits how much direction can personalise rankings.
 
 ## Phase 5 — Expansion
 - Market selection and venue order are kept in internal planning documents.

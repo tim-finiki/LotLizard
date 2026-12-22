@@ -19,8 +19,8 @@ const highmark: Venue = {
     {
       id: "prepaid",
       title: "Official lots are pre-paid only",
-      body: "Every Bills lot requires a parking pass bought in advance, valid only for the lot printed on it. There is no game-day cash or card sale except at the first-come, first-served ADA lots.",
-      attribution: attr("medium", ["bills-parking", "bills-gameday"]),
+      body: "Every Bills lot requires a parking pass bought in advance, valid only for the lot printed on it. Passes were listed as sold out on Dec 21, 2026. The only game-day sales are at the first-come, first-served ADA lots, which are cashless. The Bills also point fans to the former ECC South Campus, where no advance permit is needed.",
+      attribution: attr("high", ["bills-parking", "bills-gameday"]),
     },
     {
       id: "hours",
@@ -37,7 +37,7 @@ const highmark: Venue = {
     {
       id: "rv-bus",
       title: "RVs, buses and limos",
-      body: "The RV lot opens at 8:00 AM the day before home games; RVs cannot enter on game day. Buses and limos need an advance permit from the Bills Ticket Office.",
+      body: "RVs enter the RV lot between 8:00 AM and 10:00 PM the day before home games and cannot enter on game day. The RV lot is closed for concerts. Buses and limos need an advance permit from the Bills Ticket Office.",
       attribution: attr("medium", ["bills-parking"]),
     },
     {
