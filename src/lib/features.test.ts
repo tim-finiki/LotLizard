@@ -95,13 +95,15 @@ describe("amenity filtering keeps map, list and rankings in sync", () => {
 describe("Highmark universal amenity data", () => {
   const slugs = (features: UniversalAmenity[]) => run(HIGHMARK_FACILITIES, features).visible.map((f) => f.slug).sort();
 
-  it("claims only what a source confirms: ADA at the ADA lots, restrooms and no EV charging at the operator-documented private lots", () => {
+  it("claims only what a source confirms: ADA at the ADA lots, restrooms and no EV charging at the operator- or team-documented lots", () => {
     const claims = HIGHMARK_FACILITIES.flatMap((f) =>
       UNIVERSAL_AMENITIES.filter((k) => featureState(f, k) !== "unknown").map((k) => `${f.slug}:${k}:${featureState(f, k)}`),
     );
     expect(claims.sort()).toEqual([
       "big-g-lot:restrooms:available",
       "blue-ada-lot:ada:available",
+      "lot-50-pilger-pl:restrooms:available",
+      "rv-lot:restrooms:available",
       "white-ada-lot:ada:available",
       "yellow-brick-parking-lot-2:ev_charging:unavailable",
       "yellow-brick-parking-lot-2:restrooms:available",
@@ -110,10 +112,10 @@ describe("Highmark universal amenity data", () => {
     ]);
   });
 
-  it("returns only confirmed lots: none for covered parking or EV charging, operator-documented lots for restrooms", () => {
+  it("returns only confirmed lots: none for covered parking or EV charging, documented lots for restrooms", () => {
     expect(slugs(["covered"])).toEqual([]);
     expect(slugs(["ev_charging"])).toEqual([]);
-    expect(slugs(["restrooms"])).toEqual(["big-g-lot", "yellow-brick-parking", "yellow-brick-parking-lot-2"]);
+    expect(slugs(["restrooms"])).toEqual(["big-g-lot", "lot-50-pilger-pl", "rv-lot", "yellow-brick-parking", "yellow-brick-parking-lot-2"]);
     expect(slugs(["ada"])).toEqual(["blue-ada-lot", "white-ada-lot"]);
   });
 

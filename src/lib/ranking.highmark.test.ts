@@ -39,8 +39,8 @@ describe("Highmark ranking responds to priorities", () => {
 
   it("ranks on cost only where lot-specific prices exist", () => {
     const r = rank({ weights: W(5, 0, 0, 0) });
-    // Only Hammer's Lot and Danny's South have lot-specific prices; official lots share an area-wide range.
-    expect(order(r)).toEqual(["hammers-lot", "dannys-south"]);
+    // Cheapest first across lots with their own price; official lots share an area-wide range.
+    expect(order(r)).toEqual(["wings-meeting-place", "abbott-rd-parking", "dans-lot", "hammers-lot", "bruces-lot", "dannys-south", "5156-lot", "buffalo-premier"]);
     const gold = r.find((x) => x.facility.slug === "gold-lot")!;
     expect(gold.rank).toBeNull();
     expect(gold.factors.cost.known).toBe(false);

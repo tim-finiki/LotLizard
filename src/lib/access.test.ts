@@ -214,21 +214,22 @@ describe("published ownership and access data", () => {
   });
 
   it("Bills: official lots are venue-operated and pass-only; public ownership isn't confirmed", () => {
-    const officialPass = ["blue-lot", "bronze-lot", "bus-limo-lot", "gold-lot", "gray-lot", "green-lot", "orange-lot", "platinum-lot", "white-lot"];
+    const officialPass = ["blue-lot", "bronze-lot", "bus-limo-lot", "gold-lot", "gray-lot", "green-lot", "orange-lot", "platinum-lot", "rv-lot", "white-lot"];
     // The ADA lots need a disability placard, which counts as a permit.
     const withAda = [...officialPass, "blue-ada-lot", "white-ada-lot"].sort();
     expect(visible("highmark-stadium", p({ access: ["pass_required"] }))).toEqual(withAda);
     // Bills-run ADA lots are venue-operated surface lots too.
     expect(visible("highmark-stadium", p({ access: ["pass_required"], owner: ["venue"], form: ["surface"] }))).toEqual(withAda);
     expect(visible("highmark-stadium", p({ owner: ["public"] }))).toEqual([]);
-    // Only Big G's Lot states on its own site that it's family-owned and first come, first served; other
-    // private lots are reported private but not confirmed, so they aren't a match yet.
-    expect(visible("highmark-stadium", p({ owner: ["private"], access: ["public"] }))).toEqual(["big-g-lot"]);
+    // These three state on their own sites that the lot is theirs and open to anyone; other private
+    // lots are reported private but not confirmed, so they aren't a match yet.
+    expect(visible("highmark-stadium", p({ owner: ["private"], access: ["public"] }))).toEqual(["big-g-lot", "dannys-south", "wings-meeting-place"]);
     expect(visible("highmark-stadium", p({ form: ["garage"] }))).toEqual([]);
     // Official passes are prepay-only (medium), so they're also "reservation required".
     expect(visible("highmark-stadium", p({ access: ["pass_required"], reservation: ["required"] }))).toEqual(officialPass);
     // Hammer's Lot is reported pay-on-arrival from a single low-confidence listing, so it isn't confirmed.
-    expect(visible("highmark-stadium", p({ reservation: ["not_required"] }))).toEqual([]);
+    // The Bills sell ADA parking on arrival.
+    expect(visible("highmark-stadium", p({ reservation: ["not_required"] }))).toEqual(["blue-ada-lot", "white-ada-lot"]);
   });
 
   it("KeyBank Center: garages vs surface lot, city ramp publicly owned, disputed ownership left unconfirmed", () => {

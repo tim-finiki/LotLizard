@@ -44,12 +44,15 @@ describe("Highmark private lots", () => {
   const privateLots = HIGHMARK_FACILITIES.filter((f) => f.type === "private_lot");
   const sourceType = new Map(SOURCES.map((s) => [s.id, s.type]));
 
-  it("lists the six published private lots", () => {
+  it("lists the nine published private lots", () => {
     expect(privateLots.map((f) => f.slug).sort()).toEqual([
+      "abbott-rd-parking",
       "big-g-lot",
+      "buffalo-premier",
       "dannys-south",
       "gorilla-parking",
       "hammers-lot",
+      "wings-meeting-place",
       "yellow-brick-parking",
       "yellow-brick-parking-lot-2",
     ]);
@@ -75,8 +78,41 @@ describe("Highmark private lots", () => {
       expect(f.exit.rating, slug).toBeUndefined();
       expect(f.exit.directions, slug).toBeUndefined();
       expect(f.walkMinutes, slug).toBeUndefined();
-      // Only the operator's own advertised starting price, marked as not lot-specific.
-      for (const p of f.prices) expect(p.scope, slug).toBe("area");
+      // Car prices are only the operator's own advertised starting price, marked as not lot-specific.
+      for (const p of f.prices.filter((x) => x.vehicle === "car")) expect(p.scope, slug).toBe("area");
     }
+    // RVs must use Yellow Brick's Lot 2, so its overnight RV rate is specific to that lot.
+    const rv = HIGHMARK_FACILITIES.find((x) => x.slug === "yellow-brick-parking-lot-2")!.prices.find((p) => p.vehicle === "rv")!;
+    expect(rv).toMatchObject({ min: 350, max: 350 });
+    expect(rv.scope).toBeUndefined();
+  });
+
+  it("lists home driveways without a street address, but with a link to book", () => {
+    const homes = HIGHMARK_FACILITIES.filter((f) => f.type === "residential");
+    expect(homes.map((f) => f.slug).sort()).toEqual(["5156-lot", "bruces-lot", "dans-lot", "lot-50-pilger-pl"]);
+    for (const f of homes) {
+      expect(f.address, f.slug).toBeUndefined();
+      expect(f.location, f.slug).toBeUndefined();
+      expect(f.booking?.url, f.slug).toMatch(/^https:/);
+    }
+  });
+
+  it("doesn't pin the lots added from 2026-12-21 research, and dates and sources every price", () => {
+    for (const slug of ["former-ecc-south-campus", "wings-meeting-place", "buffalo-premier", "abbott-rd-parking", "dans-lot", "bruces-lot", "5156-lot", "lot-50-pilger-pl"]) {
+      const f = HIGHMARK_FACILITIES.find((x) => x.slug === slug)!;
+      expect(f.location, slug).toBeUndefined();
+      expect(f.exit.rating, slug).toBeUndefined();
+      for (const p of f.prices) {
+        expect(p.observedAt, slug).toBe("2026-12-21");
+        expect(p.attribution.confidence, slug).toBe("medium");
+      }
+    }
+  });
+
+  it("keeps a playoff-only price out of the lot's regular prices", () => {
+    // bestPrice falls back to any price it has, so a playoff rate would show for every game.
+    const lot50 = HIGHMARK_FACILITIES.find((x) => x.slug === "lot-50-pilger-pl")!;
+    expect(lot50.prices).toEqual([]);
+    expect(lot50.description).toMatch(/\$209 including fees/);
   });
 });

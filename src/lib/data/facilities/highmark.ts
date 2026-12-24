@@ -5,12 +5,14 @@ import { attr, fact } from "@/lib/data/attr";
  * Highmark Stadium (Orchard Park, NY) — LotLizard pilot.
  *
  * Data honesty notes:
- * - The 2026 official lot names come from third-party guides (ArenaCapacity, ParkingAccess);
- *   the Bills' own lot map has not been reviewed directly, so names are "low" confidence.
+ * - Official lot names, entry directions and rules were read directly on the Bills' parking page
+ *   (2026-12-21). Which side of Abbott Road each lot is on still comes from third-party guides.
  * - No official 2026 per-lot price was found. Official-lot prices shown are a third-party
  *   range that is explicitly NOT lot-specific.
  * - Every map pin is an approximate editorial placement. Lots with no locating source
  *   have no pin at all.
+ * - Home driveways (type "residential") are listed without a house number: the booking page gives it.
+ * - Marketplace prices are what the listing showed for one game on the date observed, before fees.
  */
 
 const VENUE_ID = "highmark-stadium";
@@ -23,13 +25,22 @@ const PIN_NOTE = "Approximate editorial pin — entrance not surveyed.";
 const officialPrepay: PaymentPolicy = {
   accepted: [],
   timing: "prepay_required",
-  reportedAt: "2026-10-29",
-  notes: "Pass must be bought in advance and is valid only for the lot printed on it. No cash or card sales at the lot on game day. Accepted payment methods for passes not yet documented.",
-  attribution: attr("medium", ["bills-parking", "bills-gameday"]),
+  reportedAt: "2026-12-21",
+  notes: "Pass must be bought in advance and is valid only for the lot printed on it. No cash or card sales at the lot on game day. The Bills listed passes as sold out on Dec 21, 2026. Accepted payment methods for passes not yet documented.",
+  attribution: attr("high", ["bills-parking", "bills-gameday"]),
 };
-const officialTailgate = fact<boolean | "unknown">(true, "medium", ["bills-parking"], "Tailgating allowed from lot opening (4 hours before kickoff) until kickoff. No post-game tailgating.");
+/** ADA lots are the one place the Bills sell parking on the day. The page says "cashless" without naming methods. */
+const adaPayment: PaymentPolicy = {
+  accepted: [],
+  notAccepted: ["cash"],
+  timing: "pay_on_arrival",
+  reportedAt: "2026-12-21",
+  notes: "First-come, first-served. Payment is cashless and made on arrival; no advance permits are sold. The Bills don't say which cards or apps are taken, and the price isn't published.",
+  attribution: attr("high", ["bills-parking"]),
+};
+const officialTailgate = fact<boolean | "unknown">(true, "high", ["bills-parking"], "Tailgating allowed from lot opening (4 hours before kickoff) until kickoff. No post-game tailgating.");
 /** Bills lots are pass-only; the stadium property is public, but individual lot parcels aren't confirmed. */
-const officialAccess = fact<AccessLevel>("pass_required", "medium", ["bills-parking", "bills-gameday"], "A pass bought in advance is required and is valid only for the lot printed on it.");
+const officialAccess = fact<AccessLevel>("pass_required", "high", ["bills-parking", "bills-gameday"], "A pass bought in advance is required and is valid only for the lot printed on it.");
 const officialOwnership = fact<Ownership>(
   "public",
   "low",
@@ -58,6 +69,7 @@ function officialLot(
   name: string,
   side: "west" | "east",
   location: { lat: number; lng: number },
+  entry: string,
 ): ParkingFacility {
   const sideText =
     side === "west"
@@ -72,8 +84,14 @@ function officialLot(
     operator: "Buffalo Bills",
     ownership: officialOwnership,
     access: officialAccess,
+    entrance: {
+      instructions: `${entry} Follow traffic control personnel and parking staff.`,
+      verification: "unverified",
+      reportedAt: "2026-12-21",
+      attribution: attr("high", ["bills-parking"], "The Bills' lot entry directions. Stadium drives may not show in map apps."),
+    },
     location: { ...location, precision: "approximate" },
-    description: `Official Bills lot ${sideText}, per the 2026 lot configuration reported by third-party guides. Pass must be bought in advance.`,
+    description: `Official Bills lot ${sideText}, per the 2026 lot configuration reported by third-party guides. Pass must be bought in advance; the Bills listed passes as sold out on Dec 21, 2026.`,
     prices: [officialPriceRange(slug)],
     payment: officialPrepay,
     amenities: officialAmenities,
@@ -88,7 +106,7 @@ function officialLot(
           : ["Big Tree Rd eastbound to Route 219 (one-way post-game)", "Southwestern Blvd (US-20)"],
     },
     vehicleTypes: ["car"],
-    attribution: attr("low", ["arenacapacity", "parkingaccess", "buffnews-lots", "lotlizard-editorial"], `Lot name/side from third-party guides. ${PIN_NOTE}`),
+    attribution: attr("low", ["bills-parking", "arenacapacity", "parkingaccess", "buffnews-lots", "lotlizard-editorial"], `Lot name and entry directions from the Bills' parking page; side of Abbott Road from third-party guides. ${PIN_NOTE}`),
   };
 }
 
@@ -104,7 +122,23 @@ const YELLOW_BRICK_FEATURES: ParkingFacility["features"] = {
   ev_charging: { state: "unavailable", reportedAt: "2026-10-30", notes: "The operator says there is no EV charging.", attribution: attr("medium", ["yellowbrick-faq"]) },
 };
 const YELLOW_BRICK_TAILGATE = fact<boolean | "unknown">(true, "medium", ["yellowbrick-faq"], "Tailgating permitted within the operator's space restrictions.");
-const YELLOW_BRICK_TAILGATE_RULES = "Small grills, tables and chairs allowed. No ground fires, fireworks, loud music or karaoke (operator rules).";
+const YELLOW_BRICK_TAILGATE_RULES = "Small grills, tables and chairs allowed. Canopies up to 10×10 ft that partly cover the vehicle and reach no more than 6 ft past it. No ground fires, fireworks, loud music or karaoke (operator rules).";
+
+/** The operator's "starting at" price for every event it had on sale, across its lots (not a lot-specific price). */
+function yellowBrickCurrent(lot: string): PriceObservation {
+  return {
+    id: `${lot}-2026-12-21-from`,
+    min: 70,
+    max: 70,
+    vehicle: "car",
+    eventKind: "any",
+    season: "2026",
+    observedAt: "2026-12-21",
+    paymentNotes: "\"Starting at $70\" for every event on sale on Dec 21, 2026: Bills vs. Jets and four June 2027 concerts. An extra space for tents or tailgating is another $70, and overnight car parking is $90 for the Jets game. Season passes are sold out.",
+    scope: "area",
+    attribution: attr("medium", ["yellowbrick-site", "yellowbrick-jets"], "Operator's starting price across its lots; not specific to this lot."),
+  };
+}
 
 /** The operator's advertised "starting at" price for one event, across its lots (not a lot-specific price). */
 function yellowBrickRavens(lot: string): PriceObservation {
@@ -116,21 +150,64 @@ function yellowBrickRavens(lot: string): PriceObservation {
     eventKind: "nfl_regular",
     season: "2026",
     observedAt: "2026-10-30",
-    paymentNotes: "Advertised as \"starting at $70\" for Bills vs. Ravens (Nov 1, 2026); reserved through the operator. Prices for other events and specific lots aren't published.",
+    paymentNotes: "Advertised as \"starting at $70\" for Bills vs. Ravens (Nov 1, 2026); reserved through the operator. Kept as price history.",
     scope: "area",
     attribution: attr("medium", ["yellowbrick-site"], "Operator's starting price across its lots for one game; not specific to this lot."),
   };
 }
 
+/** DIBS (event-parking marketplace): what each host's listing showed for Bills vs. Jets on 2026-12-21. */
+const DIBS_BOOKING = { url: "https://www.dibs-parking.com/venue/highmark-stadium", partner: "DIBS", isAffiliate: false };
+const DIBS_ACCESS = fact<AccessLevel>("public", "medium", ["dibs-jets"], "Anyone can reserve it on DIBS.");
+const DIBS_TAILGATE = fact<boolean | "unknown">(true, "medium", ["dibs-jets"], "The listing says tailgating is allowed.");
+const DIBS_ATTRIBUTION = attr("medium", ["dibs-jets"], "Host's listing on DIBS; not field-verified by LotLizard.");
+const DIBS_PAYMENT: PaymentPolicy = {
+  accepted: [],
+  reportedAt: "2026-12-21",
+  notes: "Reserved and paid for on DIBS, which adds a service fee at checkout. Accepted payment methods and drive-up sales aren't stated.",
+  attribution: attr("medium", ["dibs-jets"]),
+};
+function dibsJets(lot: string, amount: number): PriceObservation {
+  return {
+    id: `${lot}-2027-01-jets`,
+    min: amount,
+    max: amount,
+    vehicle: "car",
+    eventKind: "nfl_regular",
+    season: "2026",
+    observedAt: "2026-12-21",
+    paymentNotes: "Listed on DIBS for Bills vs. Jets (Week 18), before the service fee. Other games may cost more or less.",
+    attribution: attr("medium", ["dibs-jets"], "This lot's own listed price for one game."),
+  };
+}
+/** DIBS's walking estimate to the stadium. */
+function dibsWalk(minutes: number, miles: string) {
+  return fact(minutes, "low", ["dibs-jets"], `DIBS's estimate for ${miles} miles to the stadium; not measured by LotLizard.`);
+}
+
+function wingsPrice(vehicle: "car" | "rv" | "bus" | "limo", amount: number, paymentNotes: string): PriceObservation {
+  return {
+    id: `wings-meeting-place-2026-${vehicle}`,
+    min: amount,
+    max: amount,
+    vehicle,
+    eventKind: "nfl_regular",
+    season: "2026",
+    observedAt: "2026-12-21",
+    paymentNotes,
+    attribution: attr("medium", ["wings-parking"], "The operator's posted rate. Its page refers to \"this football season\" without naming the year."),
+  };
+}
+
 export const HIGHMARK_FACILITIES: ParkingFacility[] = [
-  officialLot("platinum-lot", "Platinum Lot", "west", { lat: 42.7748, lng: -78.7928 }),
-  officialLot("gold-lot", "Gold Lot", "west", { lat: 42.7712, lng: -78.7948 }),
-  officialLot("gray-lot", "Gray Lot", "west", { lat: 42.7738, lng: -78.7968 }),
-  officialLot("bronze-lot", "Bronze Lot", "west", { lat: 42.7698, lng: -78.7922 }),
-  officialLot("white-lot", "White Lot", "east", { lat: 42.7766, lng: -78.7858 }),
-  officialLot("orange-lot", "Orange Lot", "east", { lat: 42.7781, lng: -78.7884 }),
-  officialLot("blue-lot", "Blue Lot", "east", { lat: 42.7726, lng: -78.7848 }),
-  officialLot("green-lot", "Green Lot", "east", { lat: 42.7702, lng: -78.7868 }),
+  officialLot("platinum-lot", "Platinum Lot", "west", { lat: 42.7748, lng: -78.7928 }, "Approach on Southwestern Blvd (Route 20) from the west and turn right onto Platinum Dr. There is no access from Big Tree Rd."),
+  officialLot("gold-lot", "Gold Lot", "west", { lat: 42.7712, lng: -78.7948 }, "Approach on Big Tree Rd (Route 20A) from the west and turn left onto Gold Dr."),
+  officialLot("gray-lot", "Gray Lot", "west", { lat: 42.7738, lng: -78.7968 }, "Approach on Abbott Rd from the south and turn left onto Gray Dr. There is no access from Big Tree Rd."),
+  officialLot("bronze-lot", "Bronze Lot", "west", { lat: 42.7698, lng: -78.7922 }, "Approach on Southwestern Blvd (Route 20) from the west and turn right onto Bronze Dr. There is no access from Big Tree Rd or Abbott Rd."),
+  officialLot("white-lot", "White Lot", "east", { lat: 42.7766, lng: -78.7858 }, "Approach on Southwestern Blvd (Route 20) from the east and turn left onto Orange Dr. There is no access from Abbott Rd."),
+  officialLot("orange-lot", "Orange Lot", "east", { lat: 42.7781, lng: -78.7884 }, "Approach on Southwestern Blvd (Route 20) from the east and turn left onto Orange Dr. There is no access from Abbott Rd."),
+  officialLot("blue-lot", "Blue Lot", "east", { lat: 42.7726, lng: -78.7848 }, "Approach on Big Tree Rd (Route 20A) from the east and turn right onto Fieldhouse Dr. There is no access from Abbott Rd."),
+  officialLot("green-lot", "Green Lot", "east", { lat: 42.7702, lng: -78.7868 }, "Approach on Big Tree Rd (Route 20A) from the east and turn right onto Fieldhouse Dr."),
   {
     id: "highmark-blue-ada",
     slug: "blue-ada-lot",
@@ -149,12 +226,7 @@ export const HIGHMARK_FACILITIES: ParkingFacility[] = [
     location: { lat: 42.7714, lng: -78.7862, precision: "approximate" },
     description: "Accessible parking, first-come, first-served. Access only from Fieldhouse Dr via Big Tree Rd. ADA lots are the exception to pre-purchase.",
     prices: [],
-    payment: {
-      accepted: [],
-      reportedAt: "2026-09-15",
-      notes: "First-come, first-served and exempt from the pre-purchase rule. Whether and how you pay on arrival isn't confirmed.",
-      attribution: attr("medium", ["wgrz-opener-traffic", "bills-parking"]),
-    },
+    payment: adaPayment,
     amenities: fact<ParkingFacility["amenities"]["value"]>([], "unverified", ["lotlizard-editorial"]),
     features: {
       ada: {
@@ -164,7 +236,7 @@ export const HIGHMARK_FACILITIES: ParkingFacility[] = [
         attribution: attr("medium", ["wgrz-opener-traffic", "bills-parking"]),
       },
     },
-    tailgating: { allowed: fact<boolean | "unknown">("unknown", "unverified", ["lotlizard-editorial"]) },
+    tailgating: { allowed: fact<boolean | "unknown">(true, "high", ["bills-parking"], "All tailgating must fit inside your ADA space's striping; never in the crosshatched access aisles.") },
     exit: { routes: ["Fieldhouse Dr → Big Tree Rd"] },
     vehicleTypes: ["car"],
     attribution: attr("medium", ["wgrz-opener-traffic"], `Erie County Sheriff release for the 2026 home opener. ${PIN_NOTE}`),
@@ -187,12 +259,7 @@ export const HIGHMARK_FACILITIES: ParkingFacility[] = [
     location: { lat: 42.7774, lng: -78.7870, precision: "approximate" },
     description: "Accessible parking, first-come, first-served. Access only from Orange Dr via Southwestern Blvd.",
     prices: [],
-    payment: {
-      accepted: [],
-      reportedAt: "2026-09-15",
-      notes: "First-come, first-served and exempt from the pre-purchase rule. Whether and how you pay on arrival isn't confirmed.",
-      attribution: attr("medium", ["wgrz-opener-traffic", "bills-parking"]),
-    },
+    payment: adaPayment,
     amenities: fact<ParkingFacility["amenities"]["value"]>([], "unverified", ["lotlizard-editorial"]),
     features: {
       ada: {
@@ -202,7 +269,7 @@ export const HIGHMARK_FACILITIES: ParkingFacility[] = [
         attribution: attr("medium", ["wgrz-opener-traffic", "bills-parking"]),
       },
     },
-    tailgating: { allowed: fact<boolean | "unknown">("unknown", "unverified", ["lotlizard-editorial"]) },
+    tailgating: { allowed: fact<boolean | "unknown">(true, "high", ["bills-parking"], "All tailgating must fit inside your ADA space's striping; never in the crosshatched access aisles.") },
     exit: { routes: ["Orange Dr → Southwestern Blvd (US-20)"] },
     vehicleTypes: ["car"],
     attribution: attr("medium", ["wgrz-opener-traffic"], `Erie County Sheriff release for the 2026 home opener. ${PIN_NOTE}`),
@@ -214,14 +281,24 @@ export const HIGHMARK_FACILITIES: ParkingFacility[] = [
     name: "Official RV Lot",
     type: "official_lot",
     operator: "Buffalo Bills",
-    description: "Opens at 8:00 AM the day before home games. No RV entry on game day. Location not yet confirmed, so it is not pinned on the map.",
+    description: "For Bills home games only, not concerts. RVs enter between 8:00 AM and 10:00 PM the day before the game; there is no game-day entry, and no leaving and re-entering on game day. Portable toilets, but no power or septic service. Quiet hours start at 10:00 PM. The exact location isn't confirmed, so it is not pinned on the map.",
+    access: officialAccess,
+    entrance: {
+      instructions: "Entry is off Southwestern Blvd (Route 20), 8:00 AM to 10:00 PM the day before the game. No lining up along Southwestern Blvd.",
+      verification: "unverified",
+      reportedAt: "2026-12-21",
+      attribution: attr("high", ["bills-parking"]),
+    },
     prices: [],
     payment: officialPrepay,
     amenities: fact<ParkingFacility["amenities"]["value"]>(["rv_friendly", "tailgate_area"], "medium", ["bills-parking"]),
+    features: {
+      restrooms: { state: "available", reportedAt: "2026-12-21", notes: "Portable toilets in the lot.", attribution: attr("high", ["bills-parking"]) },
+    },
     tailgating: { allowed: officialTailgate },
-    exit: {},
+    exit: { notes: "RVs can't leave until 2 hours after the game and must be out by 2:00 PM the next day." },
     vehicleTypes: ["rv"],
-    attribution: attr("medium", ["bills-parking"], "Hours from official Bills parking page (via search). Location unknown."),
+    attribution: attr("medium", ["bills-parking"], "Hours and rules from the Bills' parking page. Location unknown."),
   },
   {
     id: "highmark-bus-limo",
@@ -232,8 +309,20 @@ export const HIGHMARK_FACILITIES: ParkingFacility[] = [
     operator: "Buffalo Bills",
     access: fact<AccessLevel>("pass_required", "medium", ["bills-parking"], "Advance permit from the Bills Ticket Office required; vehicles without one are turned away."),
     location: { lat: 42.7801, lng: -78.7893, precision: "approximate" },
-    description: "Advance permit from the Bills Ticket Office required; vehicles without a permit are turned away. Only limos carrying 11 or fewer may tailgate. Location reported along Southwestern Blvd in 2025 and may have changed.",
-    prices: [],
+    description: "Advance permit from the Bills Ticket Office required; vehicles without a permit are turned away. Only limos carrying 11 or fewer may tailgate. Sprinter vans park here too and need a pass in advance. Location reported along Southwestern Blvd in 2025 and may have changed.",
+    prices: [
+      {
+        id: "bus-lot-2026",
+        min: 150,
+        max: 150,
+        vehicle: "bus",
+        eventKind: "nfl_regular",
+        season: "2026",
+        observedAt: "2026-12-19",
+        paymentNotes: "Parking only. Two guides put the package with Tailgate Village access at about $350 per vehicle.",
+        attribution: attr("low", ["arenacapacity", "tickpick-tailgate"], "Two third-party guides; the Bills don't publish a price."),
+      },
+    ],
     payment: {
       accepted: [],
       timing: "prepay_required",
@@ -243,7 +332,7 @@ export const HIGHMARK_FACILITIES: ParkingFacility[] = [
     },
     amenities: fact<ParkingFacility["amenities"]["value"]>([], "unverified", ["lotlizard-editorial"]),
     tailgating: { allowed: fact<boolean | "unknown">(true, "medium", ["bills-parking"], "Limos with 11 or fewer passengers only.") },
-    exit: { routes: ["Southwestern Blvd (US-20)"] },
+    exit: { routes: ["Southwestern Blvd (US-20)"], notes: "Buses and limos can't leave until 1 hour after the game." },
     vehicleTypes: ["bus", "limo"],
     attribution: attr("low", ["bills-parking", "wgrz-opener-traffic"], `Location from a 2025 report. ${PIN_NOTE}`),
   },
@@ -368,7 +457,7 @@ export const HIGHMARK_FACILITIES: ParkingFacility[] = [
     access: fact<AccessLevel>("public", "low", ["facebook-gorilla"], "Its Facebook page reportedly advertises seasonal spots for the Bills 2026 preseason and regular season; not yet confirmed directly with the operator."),
     address: "4177 Abbott Rd, Orchard Park, NY 14127",
     location: { lat: 42.7677, lng: -78.7869, precision: "approximate" },
-    description: "Private lot at the corner of Abbott Rd and Allen St. Its Facebook page reportedly advertises seasonal spots for the 2026 Bills season, and its website reportedly says it holds up to 70 cars, neither yet confirmed directly with the operator. No lot-specific price found yet.",
+    description: "Private lot at the corner of Abbott Rd and Allen St. Its website says it holds up to 70 cars and has a party barn that can be rented. Its Facebook page reportedly advertises seasonal spots for the 2026 Bills season. No lot-specific price is published.",
     prices: [
       {
         id: "abbott-area-2026",
@@ -387,7 +476,7 @@ export const HIGHMARK_FACILITIES: ParkingFacility[] = [
     tailgating: { allowed: fact<boolean | "unknown">("unknown", "unverified", ["lotlizard-editorial"]) },
     exit: { routes: ["Abbott Rd"] },
     vehicleTypes: ["car"],
-    attribution: attr("low", ["facebook-gorilla", "gorilla-site", "billsfans-tailgating"], `Operator's Facebook page and website; not yet confirmed directly with the operator. ${PIN_NOTE}`),
+    attribution: attr("medium", ["gorilla-site", "facebook-gorilla", "billsfans-tailgating"], `Address and capacity from the operator's own website. ${PIN_NOTE}`),
   },
   {
     id: "highmark-yellow-brick",
@@ -404,7 +493,7 @@ export const HIGHMARK_FACILITIES: ParkingFacility[] = [
     location: { lat: 42.7662, lng: -78.7812, precision: "approximate" },
     description:
       "The operator's main published address. Yellow Brick runs three adjacent lots on Big Tree Rd; a valid pass works in any of them for regular-size vehicles, subject to availability (RVs, oversized vehicles and overnight parking use Lot 2). Lots open four hours before events. The operator estimates a 5–10 minute walk to the stadium (operator's estimate, not measured by LotLizard).",
-    prices: [yellowBrickRavens("yellow-brick-lot-1")],
+    prices: [yellowBrickCurrent("yellow-brick-lot-1"), yellowBrickRavens("yellow-brick-lot-1")],
     payment: YELLOW_BRICK_PAYMENT,
     amenities: fact<ParkingFacility["amenities"]["value"]>(["tailgate_area"], "medium", ["yellowbrick-faq"], "Tailgating permitted within the operator's stated space restrictions."),
     features: YELLOW_BRICK_FEATURES,
@@ -420,10 +509,11 @@ export const HIGHMARK_FACILITIES: ParkingFacility[] = [
     venueId: VENUE_ID,
     name: "Danny's South",
     type: "private_lot",
-    ownership: fact<Ownership>("private", "low", ["arenacapacity"], "Described as a private lot by a third-party guide."),
+    ownership: fact<Ownership>("private", "medium", ["dannys-tailgates"], "The restaurant advertises tailgating in \"our lot\"."),
+    access: fact<AccessLevel>("public", "medium", ["yahoo-preseason-parking", "dannys-tailgates"], "The restaurant advertises car, bus and RV parking for all home games. Limos, buses and campers need a reservation, per the owner."),
     address: "4300 Abbott Rd, Orchard Park, NY 14127",
     description:
-      "Restaurant at the corner of Abbott Rd and Big Tree Rd, open for all Bills home games. Game-day lot parking is reported by a third-party guide, not by the restaurant. Not pinned until the lot's location is confirmed.",
+      "Restaurant at the corner of Abbott Rd and Big Tree Rd, open for all Bills home games, with parking and tailgating in its own lot and food available on site. The restaurant says it is a 5-minute walk to the stadium (its own estimate, not measured by LotLizard). Reserve ahead for a limo, bus or camper. Not pinned until the vehicle entrance is confirmed.",
     prices: [
       {
         id: "dannys-2026",
@@ -432,15 +522,16 @@ export const HIGHMARK_FACILITIES: ParkingFacility[] = [
         vehicle: "car",
         eventKind: "nfl_regular",
         season: "2026",
-        observedAt: "2026-07-10",
-        attribution: attr("low", ["arenacapacity"], "Single third-party report."),
+        observedAt: "2026-08-15",
+        paymentNotes: "Quoted by the owner before the Aug 15, 2026 preseason game. Regular-season prices may differ; confirm before you go.",
+        attribution: attr("medium", ["yahoo-preseason-parking", "parkingaccess"], "Owner's quote in local news coverage."),
       },
     ],
-    amenities: fact<ParkingFacility["amenities"]["value"]>([], "unverified", ["lotlizard-editorial"]),
-    tailgating: { allowed: fact<boolean | "unknown">("unknown", "unverified", ["lotlizard-editorial"]) },
+    amenities: fact<ParkingFacility["amenities"]["value"]>(["tailgate_area", "food_vendors", "rv_friendly"], "medium", ["dannys-tailgates"], "Car, bus and RV parking with food delivered to your tailgate, per the restaurant."),
+    tailgating: { allowed: fact<boolean | "unknown">(true, "medium", ["dannys-tailgates"], "The restaurant advertises tailgating in its lot on home game days.") },
     exit: {},
-    vehicleTypes: ["car"],
-    attribution: attr("low", ["arenacapacity", "dannys-site", "visitbuffalo-dannys"], "Address from the restaurant's own website; earlier LotLizard data placed it on Southwestern Blvd. Parking from a single third-party guide."),
+    vehicleTypes: ["car", "bus", "rv", "limo"],
+    attribution: attr("medium", ["dannys-tailgates", "dannys-site", "yahoo-preseason-parking", "visitbuffalo-dannys"], "Address and game-day parking from the restaurant's own website; price from its owner in local news."),
   },
   {
     id: "highmark-big-g",
@@ -455,7 +546,7 @@ export const HIGHMARK_FACILITIES: ParkingFacility[] = [
     access: fact<AccessLevel>("public", "medium", ["bigg-site"], "First come, first served."),
     address: "5375 Big Tree Rd, Orchard Park, NY 14127",
     description:
-      "Family-owned lot on Big Tree Rd. Opens four hours before events, first come, first served. The operator says it is about 450 ft from its front-yard access to the stadium's pedestrian entry area (operator's claim, not a verified walking route). No event price is published. Not pinned until the vehicle entrance is confirmed.",
+      "Family-owned lot on Big Tree Rd with room for more than 160 vehicles, none blocked in, per the operator. Opens four hours before events, first come, first served. The operator says it is about 450 ft from its front-yard access to the stadium's pedestrian entry area (operator's claim, not a verified walking route). No event price is published. Not pinned until the vehicle entrance is confirmed.",
     prices: [],
     amenities: fact<ParkingFacility["amenities"]["value"]>(["tailgate_area", "lighting"], "medium", ["bigg-site"], "Tailgating areas and lighting, per the operator."),
     features: {
@@ -487,14 +578,212 @@ export const HIGHMARK_FACILITIES: ParkingFacility[] = [
     address: "5241 Big Tree Rd, Orchard Park, NY 14127",
     description:
       "One of three adjacent Yellow Brick Parking lots on Big Tree Rd, and the one RVs, oversized vehicles and overnight parking must use. Overnight and RV arrivals the day before must arrive between 9 AM and 4 PM. No RV electric or water hookups. Lots open four hours before events. Not pinned until the entrance is confirmed.",
-    prices: [yellowBrickRavens("yellow-brick-lot-2")],
+    prices: [
+      yellowBrickCurrent("yellow-brick-lot-2"),
+      yellowBrickRavens("yellow-brick-lot-2"),
+      {
+        id: "yellow-brick-lot-2-2027-01-jets-rv",
+        min: 350,
+        max: 350,
+        vehicle: "rv",
+        eventKind: "nfl_regular",
+        season: "2026",
+        observedAt: "2026-12-21",
+        paymentNotes: "Overnight RV or camper parking for Bills vs. Jets, booked through the operator. RVs must use this lot.",
+        attribution: attr("medium", ["yellowbrick-jets", "yellowbrick-faq"], "Price from the operator's booking page; the RV-to-Lot 2 rule from its FAQ."),
+      },
+      {
+        id: "yellow-brick-2027-01-jets-limo",
+        min: 350,
+        max: 350,
+        vehicle: "limo",
+        eventKind: "nfl_regular",
+        season: "2026",
+        observedAt: "2026-12-21",
+        paymentNotes: "\"Starting at $350\" for Bills vs. Jets. Limos up to 25 ft and 20 passengers only.",
+        scope: "area",
+        attribution: attr("medium", ["yellowbrick-jets"], "Operator's starting price; it doesn't say which lot limos use."),
+      },
+    ],
     payment: YELLOW_BRICK_PAYMENT,
     amenities: fact<ParkingFacility["amenities"]["value"]>(["rv_friendly", "tailgate_area"], "medium", ["yellowbrick-faq"], "The operator's designated RV and oversized-vehicle lot; no electric or water hookups."),
     features: YELLOW_BRICK_FEATURES,
     tailgating: { allowed: YELLOW_BRICK_TAILGATE, notes: YELLOW_BRICK_TAILGATE_RULES },
     exit: {},
-    vehicleTypes: ["car", "rv"],
+    vehicleTypes: ["car", "rv", "limo"],
     booking: YELLOW_BRICK_BOOKING,
     attribution: attr("medium", ["yellowbrick-faq", "yellowbrick-site", "yellowbrick-about"], "Address from the operator's FAQ."),
+  },
+  {
+    id: "highmark-ecc-south",
+    slug: "former-ecc-south-campus",
+    venueId: VENUE_ID,
+    name: "Former ECC South Campus",
+    aliases: ["ECC South", "SUNY Erie South Campus"],
+    aliasesAttribution: attr("medium", ["bills-parking"], "The Bills call it the former ECC South Campus; the college is now SUNY Erie."),
+    type: "independent",
+    access: fact<AccessLevel>("public", "high", ["bills-parking", "bills-gameday"], "The Bills say no advance permit is required."),
+    entrance: {
+      instructions: "Enter the campus from Southwestern Blvd (Route 20) or Big Tree Rd (Route 20A).",
+      verification: "unverified",
+      reportedAt: "2026-12-21",
+      attribution: attr("high", ["bills-parking", "bills-gameday"]),
+    },
+    description:
+      "Additional fan parking the Bills point to on their parking page, where their own lots are listed as sold out. You don't need an advance permit. The Bills don't publish a price, payment methods or tailgating rules for it. Not pinned until the vehicle entrances are confirmed.",
+    prices: [],
+    amenities: fact<ParkingFacility["amenities"]["value"]>([], "unverified", ["lotlizard-editorial"]),
+    tailgating: { allowed: fact<boolean | "unknown">("unknown", "unverified", ["lotlizard-editorial"]) },
+    exit: {},
+    vehicleTypes: ["car"],
+    attribution: attr("high", ["bills-parking", "bills-gameday"], "The Bills' own parking and game-day pages."),
+  },
+  {
+    id: "highmark-wings-meeting-place",
+    slug: "wings-meeting-place",
+    venueId: VENUE_ID,
+    name: "Wings Meeting Place",
+    type: "private_lot",
+    operator: "The Wings Meeting Place",
+    ownership: fact<Ownership>("private", "medium", ["wings-parking"], "The business advertises parking in \"our lot\"."),
+    access: fact<AccessLevel>("public", "medium", ["wings-parking"], "First come, first served."),
+    address: "3964 California Rd, Orchard Park, NY 14127",
+    description:
+      "Game-day parking on California Rd, east of the stadium, for cars, campers, limos and buses. First come, first served. It is farther out than the Abbott Rd lots; the walking time isn't published. Not pinned until the vehicle entrance is confirmed.",
+    prices: [
+      wingsPrice("car", 30, "First come, first served."),
+      wingsPrice("rv", 200, "Per camper, plus $20 for each extra day."),
+      wingsPrice("bus", 250, "$250 and up, depending on vehicle size."),
+      wingsPrice("limo", 250, "$250 and up, depending on vehicle size."),
+    ],
+    amenities: fact<ParkingFacility["amenities"]["value"]>(["rv_friendly"], "medium", ["wings-parking"], "Camper parking with a rate for extra days."),
+    tailgating: { allowed: fact<boolean | "unknown">("unknown", "unverified", ["lotlizard-editorial"]) },
+    exit: {},
+    vehicleTypes: ["car", "rv", "bus", "limo"],
+    attribution: attr("medium", ["wings-parking", "billsfans-tailgating"], "Operator's own parking page."),
+  },
+  {
+    id: "highmark-buffalo-premier",
+    slug: "buffalo-premier",
+    venueId: VENUE_ID,
+    name: "Buffalo Premier",
+    type: "private_lot",
+    access: DIBS_ACCESS,
+    address: "3968 Southwestern Blvd, Orchard Park, NY 14127",
+    description:
+      "Bookable lot on Southwestern Blvd, directly across the street from the stadium per its listing, which puts it 0.3 miles away. Opens 5 hours before kickoff and closes 2 hours after the game. Not pinned until the vehicle entrance is confirmed.",
+    prices: [dibsJets("buffalo-premier", 150)],
+    payment: DIBS_PAYMENT,
+    amenities: fact<ParkingFacility["amenities"]["value"]>(["lighting", "tailgate_area"], "medium", ["dibs-jets"], "Listed as well lit with tailgating allowed."),
+    tailgating: { allowed: DIBS_TAILGATE },
+    exit: {},
+    vehicleTypes: ["car"],
+    booking: DIBS_BOOKING,
+    attribution: DIBS_ATTRIBUTION,
+  },
+  {
+    id: "highmark-abbott-rd-parking",
+    slug: "abbott-rd-parking",
+    venueId: VENUE_ID,
+    name: "Abbott Rd Parking",
+    type: "private_lot",
+    access: DIBS_ACCESS,
+    address: "3598 Abbott Rd, Orchard Park, NY 14127",
+    description:
+      "Large bookable lot beside a house on Abbott Rd, north of the stadium, with a light tower and security cameras per its listing. Opens 5 hours before kickoff and closes 2 hours after the game. Not pinned until the vehicle entrance is confirmed.",
+    walkMinutes: dibsWalk(18, "0.9"),
+    prices: [dibsJets("abbott-rd-parking", 38)],
+    payment: DIBS_PAYMENT,
+    amenities: fact<ParkingFacility["amenities"]["value"]>(["lighting", "security", "tailgate_area"], "medium", ["dibs-jets"], "Listed as well lit with security cameras and tailgating allowed."),
+    tailgating: { allowed: DIBS_TAILGATE },
+    exit: {},
+    vehicleTypes: ["car"],
+    booking: DIBS_BOOKING,
+    attribution: DIBS_ATTRIBUTION,
+  },
+  {
+    id: "highmark-dans-lot",
+    slug: "dans-lot",
+    venueId: VENUE_ID,
+    name: "Dan's Lot",
+    type: "residential",
+    access: DIBS_ACCESS,
+    description:
+      "Home driveway with a few bookable spots, just east of Abbott Rd and north of Southwestern Blvd. Opens 5 hours before kickoff and closes 2 hours after the game. The booking page gives the exact address.",
+    walkMinutes: dibsWalk(12, "0.6"),
+    prices: [dibsJets("dans-lot", 40)],
+    payment: DIBS_PAYMENT,
+    amenities: fact<ParkingFacility["amenities"]["value"]>(["tailgate_area"], "medium", ["dibs-jets"]),
+    tailgating: { allowed: DIBS_TAILGATE },
+    exit: {},
+    vehicleTypes: ["car"],
+    booking: DIBS_BOOKING,
+    attribution: DIBS_ATTRIBUTION,
+  },
+  {
+    id: "highmark-bruces-lot",
+    slug: "bruces-lot",
+    venueId: VENUE_ID,
+    name: "Bruce's Lot",
+    type: "residential",
+    access: DIBS_ACCESS,
+    description:
+      "Home driveway and lawn with a few bookable spots, just west of Abbott Rd and north of Southwestern Blvd. The host says cars are never double-parked, so you can leave when you want. Opens 5 hours before kickoff and closes 2 hours after the game. The booking page gives the exact address.",
+    walkMinutes: dibsWalk(13, "0.6"),
+    prices: [dibsJets("bruces-lot", 60)],
+    payment: DIBS_PAYMENT,
+    amenities: fact<ParkingFacility["amenities"]["value"]>([], "unverified", ["lotlizard-editorial"]),
+    tailgating: { allowed: fact<boolean | "unknown">("unknown", "unverified", ["lotlizard-editorial"], "The listing doesn't say.") },
+    exit: { notes: "The host says no car is blocked in." },
+    vehicleTypes: ["car"],
+    booking: DIBS_BOOKING,
+    attribution: DIBS_ATTRIBUTION,
+  },
+  {
+    id: "highmark-5156-lot",
+    slug: "5156-lot",
+    venueId: VENUE_ID,
+    name: "5156 Lot",
+    type: "residential",
+    access: DIBS_ACCESS,
+    description:
+      "Home driveway and lawn with a few bookable spots, just west of Abbott Rd and north of Southwestern Blvd. The host says it is well lit with security cameras. Opens 5 hours before kickoff and closes 2 hours after the game. The booking page gives the exact address.",
+    walkMinutes: dibsWalk(12, "0.6"),
+    prices: [dibsJets("5156-lot", 85)],
+    payment: DIBS_PAYMENT,
+    amenities: fact<ParkingFacility["amenities"]["value"]>(["lighting", "security", "tailgate_area"], "medium", ["dibs-jets"], "Per the host's description."),
+    tailgating: { allowed: DIBS_TAILGATE },
+    exit: {},
+    vehicleTypes: ["car"],
+    booking: DIBS_BOOKING,
+    attribution: DIBS_ATTRIBUTION,
+  },
+  {
+    id: "highmark-lot-50",
+    slug: "lot-50-pilger-pl",
+    venueId: VENUE_ID,
+    name: "Lot 50 (Pilger Pl)",
+    type: "residential",
+    access: fact<AccessLevel>("public", "medium", ["spothero-wildcard"], "Anyone can reserve it on SpotHero."),
+    // The only price found is for a playoff game, so it stays in the text: `prices` would show it for every game.
+    description:
+      "Home lot on Pilger Pl, east of Abbott Rd near Hammer's Lot, bookable on SpotHero. For a possible Jan 17, 2027 wild-card game it was listed at $209 including fees on Dec 21, 2026; no regular-season price was on sale. The host says the lot opens at 8 AM for 1 PM games, is plowed, and suggests arriving before Abbott Rd closes. The booking page gives the exact address.",
+    walkMinutes: fact(9, "low", ["spothero-wildcard"], "SpotHero's estimate for 0.4 miles to the stadium; not measured by LotLizard."),
+    prices: [],
+    payment: {
+      accepted: ["card", "paypal", "mobile_wallet"],
+      reportedAt: "2026-12-21",
+      notes: "For reservations made on SpotHero, which are prepaid with free cancellation up to 24 hours before. Whether you can pay at the lot isn't stated.",
+      attribution: attr("medium", ["spothero-wildcard"]),
+    },
+    amenities: fact<ParkingFacility["amenities"]["value"]>(["tailgate_area"], "low", ["spothero-wildcard"], "The host describes it as a tailgate spot."),
+    features: {
+      restrooms: { state: "available", reportedAt: "2026-12-21", notes: "Two portable toilets.", attribution: attr("medium", ["spothero-wildcard"]) },
+    },
+    tailgating: { allowed: fact<boolean | "unknown">(true, "low", ["spothero-wildcard"], "The host calls it an \"elite tailgate corner\"; no tailgating rules are listed.") },
+    exit: {},
+    vehicleTypes: ["car"],
+    booking: { url: "https://spothero.com/destination/buffalo/highmark-stadium-parking", partner: "SpotHero", isAffiliate: false },
+    attribution: attr("medium", ["spothero-wildcard"], "SpotHero listing with the host's own notes."),
   },
 ];
