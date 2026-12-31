@@ -43,7 +43,7 @@ describe("lot name search", () => {
   });
 
   it("matches documented operators", () => {
-    expect(found("bcar")).toEqual(["keybank-center/adam-ramp"]);
+    expect(found("bcar").sort()).toEqual(["adam-ramp", "augspurger-ramp", "fernbach-ramp", "turner-ramp"].map((s) => `keybank-center/${s}`));
     expect(searchLots(ENTRIES, "buffalo civic auto")[0]).toMatchObject({ matchedOn: "operator" });
     expect(found("buffalo bills", at("highmark-stadium"))).toContain("highmark-stadium/gold-lot");
   });

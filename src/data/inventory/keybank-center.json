@@ -1,5 +1,379 @@
 {
   "lots": {
+    "100-pearl-st-lot": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Book Now",
+          "method": "page_review",
+          "notes": "Anyone can reserve it on SpotHero.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "public"
+        },
+        "address": {
+          "confidence": "low",
+          "evidence": "100 Pearl St",
+          "method": "page_review",
+          "notes": "Street address not yet confirmed by the operator.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "100 Pearl St, Buffalo, NY 14202"
+        },
+        "covered": {
+          "confidence": "low",
+          "evidence": "Uncovered",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "unavailable"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "Uncovered; In & Out Allowed; Mon-Fri from 5 PM, all day Sat-Sun",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "Uncovered lot on Pearl St, open from 5 PM on weekdays and all day on weekends. In-and-out is allowed."
+        },
+        "entrance_instructions": {
+          "confidence": "low",
+          "evidence": "On the west side of Pearl St between W Swan St and W Seneca St.",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "On the west side of Pearl St between W Swan St and W Seneca St."
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "100 Pearl St Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "100 Pearl St Lot"
+        },
+        "operator": {
+          "confidence": "medium",
+          "evidence": "Premium Parking",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "Premium Parking"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Uncovered; Self Park",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "10 min walk (0.4 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "10"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$13.49 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $13.49 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=13;max=13;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "33-scott-st-lot": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Book Now",
+          "method": "page_review",
+          "notes": "Anyone can reserve it on SpotHero.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "public"
+        },
+        "address": {
+          "confidence": "low",
+          "evidence": "33 Scott St",
+          "method": "page_review",
+          "notes": "Street address not yet confirmed by the operator.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "33 Scott St, Buffalo, NY 14203"
+        },
+        "covered": {
+          "confidence": "low",
+          "evidence": "Uncovered",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "unavailable"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "Uncovered; On-Site Staff; No In & Out",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "Uncovered lot on Scott St. Staff are on site. In-and-out isn't allowed, so you can't leave and come back."
+        },
+        "entrance_address": {
+          "confidence": "low",
+          "evidence": "Enter at 45 Scott St",
+          "method": "page_review",
+          "notes": "Not yet confirmed by the operator.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "45 Scott St, Buffalo, NY 14203"
+        },
+        "entrance_instructions": {
+          "confidence": "low",
+          "evidence": "On the south side of Scott St between Washington St and Michigan Ave.",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "On the south side of Scott St between Washington St and Michigan Ave."
+        },
+        "entrance_verification": {
+          "confidence": "low",
+          "evidence": "Enter at 45 Scott St",
+          "method": "page_review",
+          "notes": "Directions go to the lot's street address until the entrance is confirmed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "needs_review"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "33 Scott St Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "33 Scott St Lot"
+        },
+        "operator": {
+          "confidence": "medium",
+          "evidence": "Joyce Parking",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "Joyce Parking"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Uncovered; Self Park",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "3 min walk (0.2 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "3"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$43.50 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $43.50 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=44;max=44;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "58-pearl-st-lot": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Book Now",
+          "method": "page_review",
+          "notes": "Anyone can reserve it on SpotHero.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "public"
+        },
+        "address": {
+          "confidence": "low",
+          "evidence": "58 Pearl St",
+          "method": "page_review",
+          "notes": "Street address not yet confirmed by the operator.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "58 Pearl St, Buffalo, NY 14202"
+        },
+        "covered": {
+          "confidence": "low",
+          "evidence": "Uncovered",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "unavailable"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "Uncovered; On-Site Staff; No In & Out",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "Uncovered lot on Pearl St. Staff are on site. In-and-out isn't allowed, so you can't leave and come back."
+        },
+        "entrance_address": {
+          "confidence": "low",
+          "evidence": "Enter at 28 Pearl St",
+          "method": "page_review",
+          "notes": "Not yet confirmed by the operator.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "28 Pearl St, Buffalo, NY 14202"
+        },
+        "entrance_instructions": {
+          "confidence": "low",
+          "evidence": "On the west side of Pearl St between W Seneca St and Upper Terrace.",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "On the west side of Pearl St between W Seneca St and Upper Terrace."
+        },
+        "entrance_verification": {
+          "confidence": "low",
+          "evidence": "Enter at 28 Pearl St",
+          "method": "page_review",
+          "notes": "Directions go to the lot's street address until the entrance is confirmed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "needs_review"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "58 Pearl St Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "58 Pearl St Lot"
+        },
+        "operator": {
+          "confidence": "medium",
+          "evidence": "Joyce Parking",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "Joyce Parking"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Uncovered; Self Park",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "7 min walk (0.3 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "7"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$24.96 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $24.96 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=25;max=25;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
     "adam-ramp": {
       "fields": {
         "access": {
@@ -123,7 +497,195 @@
           "value": "garage"
         }
       },
-      "prices": {}
+      "prices": {
+        "car|any|lot|": {
+          "confidence": "high",
+          "evidence": "Night Rate - Enter & Exit 5:00 PM - 6:00 AM $7.00 Flat Fee; Weekend Rate - All Day $7.00 Flat Fee",
+          "method": "page_review",
+          "notes": "$7 flat on weekday nights (enter and exit between 5 PM and 6 AM) and all day on weekends. Weekday daytime events are $3 an hour, up to $11. The operator posts different rates for some events.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "min=7;max=7;vehicle=car;scope=lot;event=any"
+        }
+      }
+    },
+    "augspurger-ramp": {
+      "fields": {
+        "access": {
+          "confidence": "high",
+          "evidence": "Night Rate; Weekend Rate; hourly rate",
+          "method": "page_review",
+          "notes": "Public city ramp with hourly, night and weekend rates.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "public"
+        },
+        "address": {
+          "confidence": "high",
+          "evidence": "362 Pearl St",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "362 Pearl St, Buffalo, NY"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "1432 Spaces; clearance 6'10\"",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "City-owned ramp at 362 Pearl St run by Buffalo Civic Auto Ramps, with about 1,432 spaces. Posted vehicle clearance is 6'10\" (6 ft 10 in); taller vehicles won't fit. The walk to the arena hasn't been measured."
+        },
+        "name": {
+          "confidence": "high",
+          "evidence": "Augspurger Parking Ramp",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "Augspurger Ramp"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "Buffalo Civic Auto Ramps: Parking Locations",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "Buffalo Civic Auto Ramps (BCAR)"
+        },
+        "ownership": {
+          "confidence": "high",
+          "evidence": "City of Buffalo owned public parking ramps, managed by Buffalo Civic Auto Ramps; The Adam, Augspurger, Fernbach and Turner ramps",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-events"
+          ],
+          "value": "public"
+        },
+        "type": {
+          "confidence": "high",
+          "evidence": "Augspurger Parking Ramp; 1432 Spaces",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "garage"
+        }
+      },
+      "prices": {
+        "car|any|lot|": {
+          "confidence": "high",
+          "evidence": "Night Rate - Enter & Exit 5:00 PM - 6:00 AM $7.00 Flat Fee; Weekend Rate - All Day $7.00 Flat Fee",
+          "method": "page_review",
+          "notes": "$7 flat on weekday nights (enter and exit between 5 PM and 6 AM) and all day on weekends. Weekday daytime events are $3 an hour, up to $11. The operator posts different rates for some events.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "min=7;max=7;vehicle=car;scope=lot;event=any"
+        }
+      }
+    },
+    "fernbach-ramp": {
+      "fields": {
+        "access": {
+          "confidence": "high",
+          "evidence": "Night Rate; Weekend Rate; hourly rate",
+          "method": "page_review",
+          "notes": "Public city ramp with hourly, night and weekend rates.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "public"
+        },
+        "address": {
+          "confidence": "high",
+          "evidence": "220 Pearl St",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "220 Pearl St, Buffalo, NY"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "1210 Spaces; clearance 6'9\"",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "City-owned ramp at 220 Pearl St run by Buffalo Civic Auto Ramps, with about 1,210 spaces. Posted vehicle clearance is 6'9\" (6 ft 9 in); taller vehicles won't fit. The walk to the arena hasn't been measured."
+        },
+        "name": {
+          "confidence": "high",
+          "evidence": "Fernbach Parking Ramp",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "Fernbach Ramp"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "Buffalo Civic Auto Ramps: Parking Locations",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "Buffalo Civic Auto Ramps (BCAR)"
+        },
+        "ownership": {
+          "confidence": "high",
+          "evidence": "City of Buffalo owned public parking ramps, managed by Buffalo Civic Auto Ramps; The Adam, Augspurger, Fernbach and Turner ramps",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-events"
+          ],
+          "value": "public"
+        },
+        "type": {
+          "confidence": "high",
+          "evidence": "Fernbach Parking Ramp; 1210 Spaces",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "garage"
+        }
+      },
+      "prices": {
+        "car|any|lot|": {
+          "confidence": "high",
+          "evidence": "Night Rate - Enter & Exit 5:00 PM - 6:00 AM $7.00 Flat Fee; Weekend Rate - All Day $7.00 Flat Fee",
+          "method": "page_review",
+          "notes": "$7 flat on weekday nights (enter and exit between 5 PM and 6 AM) and all day on weekends. Weekday daytime events are $3 an hour, up to $11. The operator posts different rates for some events.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "min=7;max=7;vehicle=car;scope=lot;event=any"
+        }
+      }
     },
     "keybank-center-ramp": {
       "fields": {
@@ -149,14 +711,28 @@
           "value": "available"
         },
         "address": {
-          "confidence": "low",
-          "evidence": "1 Seymour H Knox III Plaza",
-          "method": "search_snippet",
-          "observedAt": "2026-10-29",
-          "sources": [
-            "en-parkopedia-com-parking-garage-keybank-center-garage-14203-buffalo"
+          "confidence": "medium",
+          "evidence": "76 Illinois Street, Buffalo, NY 14203",
+          "history": [
+            {
+              "confidence": "low",
+              "evidence": "1 Seymour H Knox III Plaza",
+              "method": "search_snippet",
+              "observedAt": "2026-10-29",
+              "replacedAt": "2026-12-31",
+              "sources": [
+                "en-parkopedia-com-parking-garage-keybank-center-garage-14203-buffalo"
+              ],
+              "value": "1 Seymour H Knox III Plaza, Buffalo, NY 14203"
+            }
           ],
-          "value": "1 Seymour H Knox III Plaza, Buffalo, NY 14203"
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "reason": "The arena's parking partner gives the ramp's own address; the earlier one is the arena's.",
+          "sources": [
+            "eventpass-justpark-com-keybank-center-parking-listings-passes-4d61938e-589c-41d4"
+          ],
+          "value": "76 Illinois St, Buffalo, NY 14203"
         },
         "aliases": {
           "confidence": "low",
@@ -239,9 +815,32 @@
             "nhl-com-sabres-fans-a-z-guide"
           ],
           "value": "garage"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "4 min walk (0.18 mi)",
+          "method": "page_review",
+          "notes": "JustPark's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "eventpass-justpark-com-keybank-center-parking-listings-passes-4d61938e-589c-41d4"
+          ],
+          "value": "4"
         }
       },
-      "prices": {}
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "high",
+          "evidence": "KeyBank Center Parking Ramp - Keybank ... Book Now for $33.00",
+          "method": "page_review",
+          "notes": "JustPark, the arena's parking partner, listed it at $33 for the Sabres games on Jan 12 and 21, 2027; Jan 9 was sold out on Dec 31, 2026. Checkout fees weren't checked, and other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "eventpass-justpark-com-keybank-center-parking-listings-passes-4d61938e-589c-41d4"
+          ],
+          "value": "min=33;max=33;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
     },
     "keybank-center-surface-lot": {
       "fields": {
@@ -257,14 +856,28 @@
           "value": "public"
         },
         "address": {
-          "confidence": "low",
-          "evidence": "118 Perry St",
-          "method": "search_snippet",
-          "observedAt": "2026-10-29",
-          "sources": [
-            "en-parkopedia-com-parking-lot-keybank-center-lot-14203-buffalo"
+          "confidence": "medium",
+          "evidence": "121 Perry Street, Buffalo, NY 14203",
+          "history": [
+            {
+              "confidence": "low",
+              "evidence": "118 Perry St",
+              "method": "search_snippet",
+              "observedAt": "2026-10-29",
+              "replacedAt": "2026-12-31",
+              "sources": [
+                "en-parkopedia-com-parking-lot-keybank-center-lot-14203-buffalo"
+              ],
+              "value": "118 Perry St, Buffalo, NY 14203"
+            }
           ],
-          "value": "118 Perry St, Buffalo, NY 14203"
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "reason": "The arena's parking partner gives this address; the earlier one came from a third-party listing.",
+          "sources": [
+            "eventpass-justpark-com-keybank-center-parking-listings-passes-4d61938e-589c-41d4"
+          ],
+          "value": "121 Perry St, Buffalo, NY 14203"
         },
         "aliases": {
           "confidence": "low",
@@ -277,14 +890,28 @@
           "value": "KeyBank Center Lot"
         },
         "description": {
-          "confidence": "medium",
-          "evidence": "KeyBank Center surface lot (Perry St./Baltimore St.)",
-          "method": "search_snippet",
-          "observedAt": "2026-10-29",
-          "sources": [
-            "nhl-com-sabres-news-buffalo-sabres-playoff-parking-traffic-information"
+          "confidence": "high",
+          "evidence": "the two KeyBank Center Surface Parking Lots off of Mississippi Street and Baltimore Street",
+          "history": [
+            {
+              "confidence": "medium",
+              "evidence": "KeyBank Center surface lot (Perry St./Baltimore St.)",
+              "method": "search_snippet",
+              "observedAt": "2026-10-29",
+              "replacedAt": "2026-12-31",
+              "sources": [
+                "nhl-com-sabres-news-buffalo-sabres-playoff-parking-traffic-information"
+              ],
+              "value": "The arena's surface lot at Perry Street and Baltimore Street. Game-to-game spaces are limited; season parking for season-ticket holders is also on Perry Street."
+            }
           ],
-          "value": "The arena's surface lot at Perry Street and Baltimore Street. Game-to-game spaces are limited; season parking for season-ticket holders is also on Perry Street."
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "reason": "The arena's directions page names both surface lots.",
+          "sources": [
+            "keybankcenter-com-plan-your-visit-directions-parking"
+          ],
+          "value": "The arena's two surface lots, off Baltimore Street and off Mississippi Street, sold as one listing on JustPark. Game-to-game spaces are limited; season parking for season-ticket holders is also on Perry Street."
         },
         "name": {
           "confidence": "medium",
@@ -337,9 +964,32 @@
             "nhl-com-sabres-news-buffalo-sabres-playoff-parking-traffic-information"
           ],
           "value": "official_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "6 min walk (0.31 mi)",
+          "method": "page_review",
+          "notes": "JustPark's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "eventpass-justpark-com-keybank-center-parking-listings-passes-4d61938e-589c-41d4"
+          ],
+          "value": "6"
         }
       },
-      "prices": {}
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "high",
+          "evidence": "KeyBank Center Surface Lots - KeyBank ... Book Now for $28.00",
+          "method": "page_review",
+          "notes": "JustPark, the arena's parking partner, listed it at $28 for the Sabres games on Jan 9, 12 and 21, 2027. Checkout fees weren't checked, and other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "eventpass-justpark-com-keybank-center-parking-listings-passes-4d61938e-589c-41d4"
+          ],
+          "value": "min=28;max=28;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
     },
     "lecom-harborcenter-ramp": {
       "fields": {
@@ -518,6 +1168,258 @@
       },
       "prices": {}
     },
+    "premium-p8002-79-pearl": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Pay to Park Now",
+          "method": "page_review",
+          "notes": "Sold to the public on the operator's site.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8002"
+          ],
+          "value": "public"
+        },
+        "address": {
+          "confidence": "medium",
+          "evidence": "Main & Seneca - 79 Pearl Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8002"
+          ],
+          "value": "79 Pearl St, Buffalo, NY 14202"
+        },
+        "aliases": {
+          "confidence": "medium",
+          "evidence": "Main & Seneca - 79 Pearl Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8002"
+          ],
+          "value": "Main & Seneca Lot"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "Main & Seneca - 79 Pearl Street, Buffalo, NY 14202; In and Out",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8002"
+          ],
+          "value": "Outdoor downtown lot at 79 Pearl St. In-and-out parking is listed, so you can leave and come back. The price varies by event."
+        },
+        "entrance_address": {
+          "confidence": "low",
+          "evidence": "Entrance: 24 W Seneca St",
+          "method": "page_review",
+          "notes": "Not yet confirmed by the operator.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "24 W Seneca St, Buffalo, NY 14202"
+        },
+        "entrance_instructions": {
+          "confidence": "low",
+          "evidence": "Getting-there directions on the lot's listing (paraphrased)",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "The entrance is on W Seneca St between Pearl St and Main St."
+        },
+        "entrance_verification": {
+          "confidence": "low",
+          "evidence": "Entrance: 24 W Seneca St",
+          "method": "page_review",
+          "notes": "Directions go to the lot's street address until the entrance is confirmed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "needs_review"
+        },
+        "location": {
+          "confidence": "medium",
+          "evidence": "Directions link on the lot's page",
+          "method": "page_review",
+          "notes": "The operator's map point; the driveway hasn't been surveyed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8002"
+          ],
+          "value": "42.880916,-78.876589,approximate"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "Main & Seneca - 79 Pearl Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8002"
+          ],
+          "value": "Premium Parking P8002 (Main & Seneca)"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "Main & Seneca - 79 Pearl Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8002"
+          ],
+          "value": "Premium Parking"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Outdoor Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8002"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "8 min walk (0.4 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "8"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$27.13 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $27.13 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=27;max=27;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "premium-p8003-437-washington": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Pay to Park Now",
+          "method": "page_review",
+          "notes": "Sold to the public on the operator's site.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8003"
+          ],
+          "value": "public"
+        },
+        "address": {
+          "confidence": "medium",
+          "evidence": "Lafayette Court Lot - 437 Washington Street, Buffalo, NY 14203",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8003"
+          ],
+          "value": "437 Washington St, Buffalo, NY 14203"
+        },
+        "aliases": {
+          "confidence": "medium",
+          "evidence": "Lafayette Court Lot - 437 Washington Street, Buffalo, NY 14203",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8003"
+          ],
+          "value": "Lafayette Court Lot"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "Lafayette Court Lot - 437 Washington Street, Buffalo, NY 14203",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8003"
+          ],
+          "value": "Outdoor lot on Washington St, listed by Premium Parking as near the Theater District. The price varies by event."
+        },
+        "location": {
+          "confidence": "medium",
+          "evidence": "Directions link on the lot's page",
+          "method": "page_review",
+          "notes": "The operator's map point; the driveway hasn't been surveyed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8003"
+          ],
+          "value": "42.886219,-78.872601,approximate"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "Lafayette Court Lot - 437 Washington Street, Buffalo, NY 14203",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8003"
+          ],
+          "value": "Premium Parking P8003 (Lafayette Court)"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "Lafayette Court Lot - 437 Washington Street, Buffalo, NY 14203",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8003"
+          ],
+          "value": "Premium Parking"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Outdoor Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8003"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "17 min walk (0.8 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "17"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$14.79 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $14.79 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=15;max=15;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
     "premium-p8011-26-mississippi": {
       "fields": {
         "access": {
@@ -545,12 +1447,26 @@
         "description": {
           "confidence": "medium",
           "evidence": "26 Mississippi St",
+          "history": [
+            {
+              "confidence": "medium",
+              "evidence": "26 Mississippi St",
+              "method": "search_snippet",
+              "observedAt": "2026-10-30",
+              "replacedAt": "2026-12-31",
+              "sources": [
+                "premiumparking-com-city-buffalo-keybank-center-sabres-vs-islanders-314"
+              ],
+              "value": "Lot on Mississippi St a short walk from KeyBank Center; Premium Parking has sold it for Sabres games. Event-day rates vary; no fixed event price is published."
+            }
+          ],
           "method": "search_snippet",
           "observedAt": "2026-10-30",
+          "reason": "A price for a Sabres game is now listed separately.",
           "sources": [
             "premiumparking-com-city-buffalo-keybank-center-sabres-vs-islanders-314"
           ],
-          "value": "Lot on Mississippi St a short walk from KeyBank Center; Premium Parking has sold it for Sabres games. Event-day rates vary; no fixed event price is published."
+          "value": "Lot on Mississippi St a short walk from KeyBank Center; Premium Parking has sold it for Sabres games. The price varies by event."
         },
         "name": {
           "confidence": "medium",
@@ -582,9 +1498,787 @@
             "mapquest-com-us-new-york-premium-parking-lot-p8011-789017429"
           ],
           "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "6 min walk",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "6"
         }
       },
-      "prices": {}
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$32.63 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $32.63 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=33;max=33;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "premium-p8012-24-s-elmwood": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Reserve Parking in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Sold to the public on the operator's site.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8012"
+          ],
+          "value": "public"
+        },
+        "ada": {
+          "confidence": "medium",
+          "evidence": "Handicap Parking",
+          "method": "page_review",
+          "notes": "The operator lists handicap parking; the number of spaces isn't given.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8012"
+          ],
+          "value": "available"
+        },
+        "address": {
+          "confidence": "medium",
+          "evidence": "City Hall Lot - 24 South Elmwood Avenue, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8012"
+          ],
+          "value": "24 S Elmwood Ave, Buffalo, NY 14202"
+        },
+        "aliases": {
+          "confidence": "medium",
+          "evidence": "City Hall Lot - 24 South Elmwood Avenue, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8012"
+          ],
+          "value": "City Hall Lot"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "City Hall Lot - 24 South Elmwood Avenue, Buffalo, NY 14202; In and Out; Overnight Parking; Pay Machine (machine does not give change)",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8012"
+          ],
+          "value": "Outdoor lot on S Elmwood Ave near City Hall. In-and-out parking is listed, so you can leave and come back. Overnight parking is listed. The pay machine doesn't give change. It's over a 20-minute walk to KeyBank Center. The price varies by event."
+        },
+        "location": {
+          "confidence": "medium",
+          "evidence": "Directions link on the lot's page",
+          "method": "page_review",
+          "notes": "The operator's map point; the driveway hasn't been surveyed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8012"
+          ],
+          "value": "42.88595,-78.880783,approximate"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "City Hall Lot - 24 South Elmwood Avenue, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8012"
+          ],
+          "value": "Premium Parking P8012 (City Hall Lot)"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "City Hall Lot - 24 South Elmwood Avenue, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8012"
+          ],
+          "value": "Premium Parking"
+        },
+        "payment_timing": {
+          "confidence": "medium",
+          "evidence": "Pay in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Premium Parking takes payment ahead or when you park, by license plate.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8012"
+          ],
+          "value": "advance_optional"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Outdoor Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8012"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "22 min walk (0.9 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "22"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$19.50 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $19.50 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=20;max=20;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "premium-p8013-bingham-church": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Reserve Parking in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Sold to the public on the operator's site.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8013"
+          ],
+          "value": "public"
+        },
+        "ada": {
+          "confidence": "medium",
+          "evidence": "Handicap Parking",
+          "method": "page_review",
+          "notes": "The operator lists handicap parking; the number of spaces isn't given.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8013"
+          ],
+          "value": "available"
+        },
+        "address": {
+          "confidence": "medium",
+          "evidence": "Bingham Lot - 150 Bingham & Church Streets, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8013"
+          ],
+          "value": "150 Bingham St & Church St, Buffalo, NY 14202"
+        },
+        "aliases": {
+          "confidence": "medium",
+          "evidence": "Bingham Lot - 150 Bingham & Church Streets, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8013"
+          ],
+          "value": "Bingham Lot"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "Bingham Lot - 150 Bingham & Church Streets, Buffalo, NY 14202; In and Out; Overnight Parking; Pay Machine (machine does not give change)",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8013"
+          ],
+          "value": "Outdoor lot at Bingham St and Church St. In-and-out parking is listed, so you can leave and come back. Overnight parking is listed. The pay machine doesn't give change. The price varies by event."
+        },
+        "ev_charging": {
+          "confidence": "low",
+          "evidence": "EV Charging",
+          "method": "page_review",
+          "notes": "From SpotHero's listing; not confirmed by the operator.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "available"
+        },
+        "location": {
+          "confidence": "medium",
+          "evidence": "Directions link on the lot's page",
+          "method": "page_review",
+          "notes": "The operator's map point; the driveway hasn't been surveyed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8013"
+          ],
+          "value": "42.883987,-78.882861,approximate"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "Bingham Lot - 150 Bingham & Church Streets, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8013"
+          ],
+          "value": "Premium Parking P8013 (Bingham Lot)"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "Bingham Lot - 150 Bingham & Church Streets, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8013"
+          ],
+          "value": "Premium Parking"
+        },
+        "payment_timing": {
+          "confidence": "medium",
+          "evidence": "Pay in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Premium Parking takes payment ahead or when you park, by license plate.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8013"
+          ],
+          "value": "advance_optional"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Outdoor Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8013"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "16 min walk (0.7 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "16"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$16.49 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $16.49 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=16;max=16;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "premium-p8014-150-bingham": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Reserve Parking in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Sold to the public on the operator's site.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8014"
+          ],
+          "value": "public"
+        },
+        "address": {
+          "confidence": "medium",
+          "evidence": "NYSTA Lot #5 - 150 Bingham Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8014"
+          ],
+          "value": "150 Bingham St, Buffalo, NY 14202"
+        },
+        "aliases": {
+          "confidence": "medium",
+          "evidence": "NYSTA Lot #5 - 150 Bingham Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8014"
+          ],
+          "value": "NYSTA Lot #5"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "NYSTA Lot #5 - 150 Bingham Street, Buffalo, NY 14202; In and Out; Overnight Parking",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8014"
+          ],
+          "value": "Lot listed by Premium Parking as near Canalside and downtown attractions. In-and-out parking is listed, so you can leave and come back. Overnight parking is listed. The price varies by event."
+        },
+        "entrance_address": {
+          "confidence": "low",
+          "evidence": "Entrance: 2 Charles St",
+          "method": "page_review",
+          "notes": "Not yet confirmed by the operator.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "2 Charles St, Buffalo, NY 14202"
+        },
+        "entrance_instructions": {
+          "confidence": "low",
+          "evidence": "Getting-there directions on the lot's listing (paraphrased)",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "Turn off Lower Terrace onto Charles St; the entrance is under the highway overpass."
+        },
+        "entrance_verification": {
+          "confidence": "low",
+          "evidence": "Entrance: 2 Charles St",
+          "method": "page_review",
+          "notes": "Directions go to the lot's street address until the entrance is confirmed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "needs_review"
+        },
+        "location": {
+          "confidence": "medium",
+          "evidence": "Directions link on the lot's page",
+          "method": "page_review",
+          "notes": "The operator's map point; the driveway hasn't been surveyed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8014"
+          ],
+          "value": "42.882599,-78.882022,approximate"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "NYSTA Lot #5 - 150 Bingham Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8014"
+          ],
+          "value": "Premium Parking P8014 (NYSTA Lot 5)"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "NYSTA Lot #5 - 150 Bingham Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8014"
+          ],
+          "value": "Premium Parking"
+        },
+        "payment_not_accepted": {
+          "confidence": "medium",
+          "evidence": "Cashless Operation",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8014"
+          ],
+          "value": "cash"
+        },
+        "payment_timing": {
+          "confidence": "medium",
+          "evidence": "Pay in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Premium Parking takes payment ahead or when you park, by license plate.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8014"
+          ],
+          "value": "advance_optional"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Outdoor Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8014"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "13 min walk (0.6 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "13"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$16.49 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $16.49 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=16;max=16;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "premium-p8017-80-church": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Reserve Parking in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Sold to the public on the operator's site.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8017"
+          ],
+          "value": "public"
+        },
+        "ada": {
+          "confidence": "medium",
+          "evidence": "Handicap Parking",
+          "method": "page_review",
+          "notes": "The operator lists handicap parking; the number of spaces isn't given.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8017"
+          ],
+          "value": "available"
+        },
+        "address": {
+          "confidence": "medium",
+          "evidence": "Cathedral Lot - 80-84 Church Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8017"
+          ],
+          "value": "80-84 Church St, Buffalo, NY 14202"
+        },
+        "aliases": {
+          "confidence": "medium",
+          "evidence": "Cathedral Lot - 80-84 Church Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8017"
+          ],
+          "value": "Cathedral Lot"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "Cathedral Lot - 80-84 Church Street, Buffalo, NY 14202; In and Out",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8017"
+          ],
+          "value": "Outdoor lot on Church St, listed by Premium Parking as near Niagara Square. In-and-out parking is listed, so you can leave and come back. The price varies by event."
+        },
+        "entrance_instructions": {
+          "confidence": "low",
+          "evidence": "Getting-there directions on the lot's listing (paraphrased)",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "On the south side of Church St between Delaware Ave and Franklin St, reached heading east only."
+        },
+        "ev_charging": {
+          "confidence": "low",
+          "evidence": "EV Charging",
+          "method": "page_review",
+          "notes": "From SpotHero's listing; not confirmed by the operator.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "available"
+        },
+        "location": {
+          "confidence": "medium",
+          "evidence": "Directions link on the lot's page",
+          "method": "page_review",
+          "notes": "The operator's map point; the driveway hasn't been surveyed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8017"
+          ],
+          "value": "42.883237,-78.878807,approximate"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "Cathedral Lot - 80-84 Church Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8017"
+          ],
+          "value": "Premium Parking P8017 (Cathedral Lot)"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "Cathedral Lot - 80-84 Church Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8017"
+          ],
+          "value": "Premium Parking"
+        },
+        "payment_not_accepted": {
+          "confidence": "medium",
+          "evidence": "Cashless Operation",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8017"
+          ],
+          "value": "cash"
+        },
+        "payment_timing": {
+          "confidence": "medium",
+          "evidence": "Pay in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Premium Parking takes payment ahead or when you park, by license plate.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8017"
+          ],
+          "value": "advance_optional"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Outdoor Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8017"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "15 min walk (0.7 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "15"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$31.19 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $31.19 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=31;max=31;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "premium-p8018-160-court": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Reserve Parking in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Sold to the public on the operator's site.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8018"
+          ],
+          "value": "public"
+        },
+        "ada": {
+          "confidence": "medium",
+          "evidence": "Handicap Parking",
+          "method": "page_review",
+          "notes": "The operator lists handicap parking; the number of spaces isn't given.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8018"
+          ],
+          "value": "available"
+        },
+        "address": {
+          "confidence": "medium",
+          "evidence": "St. Anthony's Lot - 160 Court Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8018"
+          ],
+          "value": "160 Court St, Buffalo, NY 14202"
+        },
+        "aliases": {
+          "confidence": "medium",
+          "evidence": "St. Anthony's Lot - 160 Court Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8018"
+          ],
+          "value": "St. Anthony's Lot"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "St. Anthony's Lot - 160 Court Street, Buffalo, NY 14202; In and Out; Pay Machine (machine does not give change)",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8018"
+          ],
+          "value": "Outdoor lot on Court St near City Hall. In-and-out parking is listed, so you can leave and come back. The pay machine doesn't give change. It's over a 20-minute walk to KeyBank Center. The price varies by event."
+        },
+        "entrance_address": {
+          "confidence": "low",
+          "evidence": "Entrance: 180 Court St",
+          "method": "page_review",
+          "notes": "Not yet confirmed by the operator.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "180 Court St, Buffalo, NY 14202"
+        },
+        "entrance_verification": {
+          "confidence": "low",
+          "evidence": "Entrance: 180 Court St",
+          "method": "page_review",
+          "notes": "Directions go to the lot's street address until the entrance is confirmed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "needs_review"
+        },
+        "location": {
+          "confidence": "medium",
+          "evidence": "Directions link on the lot's page",
+          "method": "page_review",
+          "notes": "The operator's map point; the driveway hasn't been surveyed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8018"
+          ],
+          "value": "42.88635,-78.880567,approximate"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "St. Anthony's Lot - 160 Court Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8018"
+          ],
+          "value": "Premium Parking P8018 (St. Anthony's)"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "St. Anthony's Lot - 160 Court Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8018"
+          ],
+          "value": "Premium Parking"
+        },
+        "payment_timing": {
+          "confidence": "medium",
+          "evidence": "Pay in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Premium Parking takes payment ahead or when you park, by license plate.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8018"
+          ],
+          "value": "advance_optional"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Outdoor Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8018"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "23 min walk (1.0 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "23"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$19.50 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $19.50 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=20;max=20;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
     },
     "premium-p8019-64-exchange": {
       "fields": {
@@ -623,12 +2317,26 @@
         "description": {
           "confidence": "medium",
           "evidence": "formerly known as Bison's Lot",
+          "history": [
+            {
+              "confidence": "medium",
+              "evidence": "formerly known as Bison's Lot",
+              "method": "search_snippet",
+              "observedAt": "2026-10-30",
+              "replacedAt": "2026-12-31",
+              "sources": [
+                "premiumparking-com-p8019"
+              ],
+              "value": "Lot on Exchange St a few blocks from KeyBank Center and Canalside, formerly known as Bison's Lot. Premium Parking sells hourly, daily, overnight and monthly parking; event-day rates vary and no fixed event price is published."
+            }
+          ],
           "method": "search_snippet",
           "observedAt": "2026-10-30",
+          "reason": "A price for a Sabres game is now listed separately.",
           "sources": [
             "premiumparking-com-p8019"
           ],
-          "value": "Lot on Exchange St a few blocks from KeyBank Center and Canalside, formerly known as Bison's Lot. Premium Parking sells hourly, daily, overnight and monthly parking; event-day rates vary and no fixed event price is published."
+          "value": "Lot on Exchange St a few blocks from KeyBank Center and Canalside, formerly known as Bison's Lot. Premium Parking sells hourly, daily, overnight and monthly parking. The price varies by event."
         },
         "name": {
           "confidence": "medium",
@@ -658,6 +2366,158 @@
           "observedAt": "2026-10-30",
           "sources": [
             "parkmobile-io-parking-locations-ny-buffalo-parking-parking-lot-64-exchange-st-lo"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "8 min walk",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "8"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$21.70 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $21.70 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=22;max=22;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "premium-p8021-aud-lot-1": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Reserve Parking in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Sold to the public on the operator's site.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8021"
+          ],
+          "value": "public"
+        },
+        "ada": {
+          "confidence": "medium",
+          "evidence": "Handicap Parking",
+          "method": "page_review",
+          "notes": "The operator lists handicap parking; the number of spaces isn't given.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8021"
+          ],
+          "value": "available"
+        },
+        "address": {
+          "confidence": "medium",
+          "evidence": "Aud Lot 1 - Pearl and Perry Streets (Northwest Corner), Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8021"
+          ],
+          "value": "Pearl St & Perry St, Buffalo, NY 14202"
+        },
+        "aliases": {
+          "confidence": "medium",
+          "evidence": "Aud Lot 1 - Pearl and Perry Streets (Northwest Corner), Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8021"
+          ],
+          "value": "Aud Lot 1"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "Aud Lot 1 - Pearl and Perry Streets (Northwest Corner), Buffalo, NY 14202; Event Parking; In and Out; Overnight Parking",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8021"
+          ],
+          "value": "Outdoor event lot on the northwest corner of Pearl St and Perry St. It wasn't on sale for the Jan 9, 2027 Sabres game when checked, and no event price was found. In-and-out parking is listed, so you can leave and come back. Overnight parking is listed."
+        },
+        "entrance_instructions": {
+          "confidence": "medium",
+          "evidence": "Aud Lot 1 - Pearl and Perry Streets (Northwest Corner), Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8021"
+          ],
+          "value": "At the northwest corner of Pearl St and Perry St."
+        },
+        "location": {
+          "confidence": "medium",
+          "evidence": "Directions link on the lot's page",
+          "method": "page_review",
+          "notes": "The operator's map point; the driveway hasn't been surveyed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8021"
+          ],
+          "value": "42.878957,-78.878253,approximate"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "Aud Lot 1 - Pearl and Perry Streets (Northwest Corner), Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8021"
+          ],
+          "value": "Premium Parking P8021 (Aud Lot 1)"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "Aud Lot 1 - Pearl and Perry Streets (Northwest Corner), Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8021"
+          ],
+          "value": "Premium Parking"
+        },
+        "payment_not_accepted": {
+          "confidence": "medium",
+          "evidence": "Cashless Operation",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8021"
+          ],
+          "value": "cash"
+        },
+        "payment_timing": {
+          "confidence": "medium",
+          "evidence": "Pay in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Premium Parking takes payment ahead or when you park, by license plate.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8021"
+          ],
+          "value": "advance_optional"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Outdoor Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8021"
           ],
           "value": "private_lot"
         }
@@ -701,12 +2561,26 @@
         "description": {
           "confidence": "medium",
           "evidence": "prime corner lot at Commercial & Perry Streets in downtown Buffalo, near the waterfront, KeyBank Center, and metro transit",
+          "history": [
+            {
+              "confidence": "medium",
+              "evidence": "prime corner lot at Commercial & Perry Streets in downtown Buffalo, near the waterfront, KeyBank Center, and metro transit",
+              "method": "search_snippet",
+              "observedAt": "2026-10-30",
+              "replacedAt": "2026-12-31",
+              "sources": [
+                "premiumparking-com-p8022"
+              ],
+              "value": "Corner lot at Commercial and Perry Streets, listed by Premium Parking as near the waterfront, KeyBank Center and Metro Rail. Event-day rates vary; no fixed event price is published."
+            }
+          ],
           "method": "search_snippet",
           "observedAt": "2026-10-30",
+          "reason": "A price for a Sabres game is now listed separately.",
           "sources": [
             "premiumparking-com-p8022"
           ],
-          "value": "Corner lot at Commercial and Perry Streets, listed by Premium Parking as near the waterfront, KeyBank Center and Metro Rail. Event-day rates vary; no fixed event price is published."
+          "value": "Corner lot at Commercial and Perry Streets, listed by Premium Parking as near the waterfront, KeyBank Center and Metro Rail. The price varies by event."
         },
         "name": {
           "confidence": "medium",
@@ -737,9 +2611,32 @@
             "premiumparking-com-p8022"
           ],
           "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "6 min walk",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "6"
         }
       },
-      "prices": {}
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$27.19 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $27.19 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=27;max=27;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
     },
     "premium-p8027-155-washington": {
       "fields": {
@@ -777,12 +2674,26 @@
         "description": {
           "confidence": "low",
           "evidence": "located on the East side of Washington St. between Scott St. and Exchange St.",
+          "history": [
+            {
+              "confidence": "low",
+              "evidence": "located on the East side of Washington St. between Scott St. and Exchange St.",
+              "method": "search_snippet",
+              "observedAt": "2026-10-30",
+              "replacedAt": "2026-12-31",
+              "sources": [
+                "spothero-com-facility-107743-155-washington-st-2-parking"
+              ],
+              "value": "Open-air lot on the east side of Washington St between Scott St and Exchange St, listed by Premium Parking as near Canalside and KeyBank Center. Event-day rates vary; no fixed event price is published."
+            }
+          ],
           "method": "search_snippet",
           "observedAt": "2026-10-30",
+          "reason": "A price for a Sabres game is now listed separately.",
           "sources": [
             "spothero-com-facility-107743-155-washington-st-2-parking"
           ],
-          "value": "Open-air lot on the east side of Washington St between Scott St and Exchange St, listed by Premium Parking as near Canalside and KeyBank Center. Event-day rates vary; no fixed event price is published."
+          "value": "Open-air lot on the east side of Washington St between Scott St and Exchange St, listed by Premium Parking as near Canalside and KeyBank Center. The price varies by event."
         },
         "name": {
           "confidence": "medium",
@@ -813,9 +2724,1068 @@
             "parkmobile-io-parking-locations-ny-buffalo-parking-parking-lot-155-washington-st"
           ],
           "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "4 min walk",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "4"
         }
       },
-      "prices": {}
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$27.19 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $27.19 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=27;max=27;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "premium-p8048-139-scott": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Reserve Parking in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Sold to the public on the operator's site.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8048"
+          ],
+          "value": "public"
+        },
+        "ada": {
+          "confidence": "medium",
+          "evidence": "Handicap Parking",
+          "method": "page_review",
+          "notes": "The operator lists handicap parking; the number of spaces isn't given.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8048"
+          ],
+          "value": "available"
+        },
+        "address": {
+          "confidence": "medium",
+          "evidence": "139 Scott Street, Buffalo, NY 14204",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8048"
+          ],
+          "value": "139 Scott St, Buffalo, NY 14204"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "139 Scott Street, Buffalo, NY 14204; Event Parking; In and Out",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8048"
+          ],
+          "value": "Outdoor event lot on Scott St, listed by Premium Parking as near KeyBank Center and I-190. In-and-out parking is listed, so you can leave and come back. The price varies by event."
+        },
+        "entrance_address": {
+          "confidence": "low",
+          "evidence": "Entrance: 72 Scott St",
+          "method": "page_review",
+          "notes": "Not yet confirmed by the operator.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "72 Scott St, Buffalo, NY 14204"
+        },
+        "entrance_verification": {
+          "confidence": "low",
+          "evidence": "Entrance: 72 Scott St",
+          "method": "page_review",
+          "notes": "Directions go to the lot's street address until the entrance is confirmed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "needs_review"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "139 Scott Street, Buffalo, NY 14204",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8048"
+          ],
+          "value": "Premium Parking P8048 (139 Scott St)"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "139 Scott Street, Buffalo, NY 14204",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8048"
+          ],
+          "value": "Premium Parking"
+        },
+        "payment_not_accepted": {
+          "confidence": "medium",
+          "evidence": "Cashless Operation",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8048"
+          ],
+          "value": "cash"
+        },
+        "payment_timing": {
+          "confidence": "medium",
+          "evidence": "Pay in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Premium Parking takes payment ahead or when you park, by license plate.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8048"
+          ],
+          "value": "advance_optional"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Outdoor Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8048"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "7 min walk (0.4 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "7"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$27.13 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $27.13 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=27;max=27;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "premium-p8050-112-lower-terrace": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Reserve Parking in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Sold to the public on the operator's site.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8050"
+          ],
+          "value": "public"
+        },
+        "address": {
+          "confidence": "medium",
+          "evidence": "Skyway Lot 3 - 112 Lower Terrace, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8050"
+          ],
+          "value": "112 Lower Terrace, Buffalo, NY 14202"
+        },
+        "aliases": {
+          "confidence": "medium",
+          "evidence": "Skyway Lot 3 - 112 Lower Terrace, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8050"
+          ],
+          "value": "Skyway Lot 3"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "Skyway Lot 3 - 112 Lower Terrace, Buffalo, NY 14202; Event Parking; In and Out",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8050"
+          ],
+          "value": "Outdoor event lot on Lower Terrace. In-and-out parking is listed, so you can leave and come back. The price varies by event."
+        },
+        "entrance_instructions": {
+          "confidence": "low",
+          "evidence": "Getting-there directions on the lot's listing (paraphrased)",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "The entrance is at Lower Terrace and W Seneca St. The street is one-way."
+        },
+        "location": {
+          "confidence": "medium",
+          "evidence": "Directions link on the lot's page",
+          "method": "page_review",
+          "notes": "The operator's map point; the driveway hasn't been surveyed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8050"
+          ],
+          "value": "42.880684,-78.878622,approximate"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "Skyway Lot 3 - 112 Lower Terrace, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8050"
+          ],
+          "value": "Premium Parking P8050 (Skyway Lot 3)"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "Skyway Lot 3 - 112 Lower Terrace, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8050"
+          ],
+          "value": "Premium Parking"
+        },
+        "payment_not_accepted": {
+          "confidence": "medium",
+          "evidence": "Cashless Operation",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8050"
+          ],
+          "value": "cash"
+        },
+        "payment_timing": {
+          "confidence": "medium",
+          "evidence": "Pay in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Premium Parking takes payment ahead or when you park, by license plate.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8050"
+          ],
+          "value": "advance_optional"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Outdoor Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8050"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "10 min walk (0.4 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "10"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$16.49 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $16.49 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=16;max=16;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "premium-p8051-65-lower-terrace": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Reserve Parking in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Sold to the public on the operator's site.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8051"
+          ],
+          "value": "public"
+        },
+        "address": {
+          "confidence": "medium",
+          "evidence": "Lot #51 - 65 - 71 Lower Terrace, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8051"
+          ],
+          "value": "65-71 Lower Terrace, Buffalo, NY 14202"
+        },
+        "aliases": {
+          "confidence": "medium",
+          "evidence": "Lot #51 - 65 - 71 Lower Terrace, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8051"
+          ],
+          "value": "Lot #51"
+        },
+        "covered": {
+          "confidence": "low",
+          "evidence": "Uncovered",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "unavailable"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "Lot #51 - 65 - 71 Lower Terrace, Buffalo, NY 14202; Event Parking",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8051"
+          ],
+          "value": "Event lot between Lower Terrace and Upper Terrace. The price varies by event."
+        },
+        "entrance_address": {
+          "confidence": "low",
+          "evidence": "Entrance: 82 Upper Terrace",
+          "method": "page_review",
+          "notes": "Not yet confirmed by the operator.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "82 Upper Terrace, Buffalo, NY 14202"
+        },
+        "entrance_instructions": {
+          "confidence": "low",
+          "evidence": "Getting-there directions on the lot's listing (paraphrased)",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "Upper Terrace is one-way; the entrance is on its southwest side between Pearl St and W Seneca St."
+        },
+        "entrance_verification": {
+          "confidence": "low",
+          "evidence": "Entrance: 82 Upper Terrace",
+          "method": "page_review",
+          "notes": "Directions go to the lot's street address until the entrance is confirmed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "needs_review"
+        },
+        "ev_charging": {
+          "confidence": "low",
+          "evidence": "EV Charging",
+          "method": "page_review",
+          "notes": "From SpotHero's listing; not confirmed by the operator.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "available"
+        },
+        "location": {
+          "confidence": "medium",
+          "evidence": "Directions link on the lot's page",
+          "method": "page_review",
+          "notes": "The operator's map point; the driveway hasn't been surveyed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8051"
+          ],
+          "value": "42.879703,-78.878438,approximate"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "Lot #51 - 65 - 71 Lower Terrace, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8051"
+          ],
+          "value": "Premium Parking P8051 (65-71 Lower Terrace)"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "Lot #51 - 65 - 71 Lower Terrace, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8051"
+          ],
+          "value": "Premium Parking"
+        },
+        "payment_timing": {
+          "confidence": "medium",
+          "evidence": "Pay in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Premium Parking takes payment ahead or when you park, by license plate.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8051"
+          ],
+          "value": "advance_optional"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Event Parking; Pay-by-Plate",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8051"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "7 min walk (0.3 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "7"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$16.49 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $16.49 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=16;max=16;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "premium-p8052-15-exchange": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Reserve Parking in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Sold to the public on the operator's site.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8052"
+          ],
+          "value": "public"
+        },
+        "address": {
+          "confidence": "medium",
+          "evidence": "Lot #52 - 15 Exchange Street, Buffalo, NY 14203",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8052"
+          ],
+          "value": "15 Exchange St, Buffalo, NY 14203"
+        },
+        "aliases": {
+          "confidence": "medium",
+          "evidence": "Lot #52 - 15 Exchange Street, Buffalo, NY 14203",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8052"
+          ],
+          "value": "Lot #52"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "Lot #52 - 15 Exchange Street, Buffalo, NY 14203; Event Parking",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8052"
+          ],
+          "value": "Outdoor event lot at 15 Exchange St. The price varies by event."
+        },
+        "entrance_instructions": {
+          "confidence": "low",
+          "evidence": "Getting-there directions on the lot's listing (paraphrased)",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "Enter from Washington St, on the west side between Exchange St and Scott St."
+        },
+        "location": {
+          "confidence": "medium",
+          "evidence": "Directions link on the lot's page",
+          "method": "page_review",
+          "notes": "The operator's map point; the driveway hasn't been surveyed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8052"
+          ],
+          "value": "42.878959,-78.875977,approximate"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "Lot #52 - 15 Exchange Street, Buffalo, NY 14203",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8052"
+          ],
+          "value": "Premium Parking P8052 (15 Exchange St)"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "Lot #52 - 15 Exchange Street, Buffalo, NY 14203",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8052"
+          ],
+          "value": "Premium Parking"
+        },
+        "payment_timing": {
+          "confidence": "medium",
+          "evidence": "Pay in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Premium Parking takes payment ahead or when you park, by license plate.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8052"
+          ],
+          "value": "advance_optional"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Outdoor Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8052"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "5 min walk (0.3 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "5"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$28.28 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $28.28 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=28;max=28;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "premium-p8053-20-wilkeson": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Reserve Parking in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Sold to the public on the operator's site.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8053"
+          ],
+          "value": "public"
+        },
+        "ada": {
+          "confidence": "medium",
+          "evidence": "Handicap Parking",
+          "method": "page_review",
+          "notes": "The operator lists handicap parking; the number of spaces isn't given.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8053"
+          ],
+          "value": "available"
+        },
+        "address": {
+          "confidence": "medium",
+          "evidence": "Waterfront Village - 20 Wilkeson Way, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8053"
+          ],
+          "value": "20 Wilkeson Way, Buffalo, NY 14202"
+        },
+        "aliases": {
+          "confidence": "medium",
+          "evidence": "Waterfront Village - 20 Wilkeson Way, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8053"
+          ],
+          "value": "Waterfront Village Lot"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "Waterfront Village - 20 Wilkeson Way, Buffalo, NY 14202; Event Parking; In and Out",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8053"
+          ],
+          "value": "Outdoor event lot at Waterfront Village, listed by Premium Parking as near Canalside and KeyBank Center. In-and-out parking is listed, so you can leave and come back. The price varies by event."
+        },
+        "entrance_instructions": {
+          "confidence": "low",
+          "evidence": "Getting-there directions on the lot's listing (paraphrased)",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "On Wilkeson Way between La Riviere Dr and Erie St."
+        },
+        "ev_charging": {
+          "confidence": "low",
+          "evidence": "EV Charging",
+          "method": "page_review",
+          "notes": "From SpotHero's listing; not confirmed by the operator.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "available"
+        },
+        "location": {
+          "confidence": "medium",
+          "evidence": "Directions link on the lot's page",
+          "method": "page_review",
+          "notes": "The operator's map point; the driveway hasn't been surveyed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8053"
+          ],
+          "value": "42.87938,-78.882971,approximate"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "Waterfront Village - 20 Wilkeson Way, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8053"
+          ],
+          "value": "Premium Parking P8053 (Waterfront Village)"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "Waterfront Village - 20 Wilkeson Way, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8053"
+          ],
+          "value": "Premium Parking"
+        },
+        "payment_not_accepted": {
+          "confidence": "medium",
+          "evidence": "Cashless Operation",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8053"
+          ],
+          "value": "cash"
+        },
+        "payment_timing": {
+          "confidence": "medium",
+          "evidence": "Pay in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Premium Parking takes payment ahead or when you park, by license plate.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8053"
+          ],
+          "value": "advance_optional"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Outdoor Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8053"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "12 min walk (0.6 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "12"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$16.49 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $16.49 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=16;max=16;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "premium-p8111-270-washington": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Reserve Parking in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Sold to the public on the operator's site.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8111"
+          ],
+          "value": "public"
+        },
+        "ada": {
+          "confidence": "medium",
+          "evidence": "Handicap Parking",
+          "method": "page_review",
+          "notes": "The operator lists handicap parking; the number of spaces isn't given.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8111"
+          ],
+          "value": "available"
+        },
+        "address": {
+          "confidence": "medium",
+          "evidence": "Main & Swan - 270 Washington Street, Buffalo, NY 14203",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8111"
+          ],
+          "value": "270 Washington St, Buffalo, NY 14203"
+        },
+        "aliases": {
+          "confidence": "medium",
+          "evidence": "Main & Swan - 270 Washington Street, Buffalo, NY 14203",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8111"
+          ],
+          "value": "Main & Swan Lot"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "Main & Swan - 270 Washington Street, Buffalo, NY 14203; Event Parking; In and Out; Overnight Parking; Pay Machine (machine does not give change)",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8111"
+          ],
+          "value": "Outdoor event lot on Washington St, listed by Premium Parking as near the waterfront, downtown and KeyBank Center. In-and-out parking is listed, so you can leave and come back. Overnight parking is listed. The pay machine doesn't give change. The price varies by event."
+        },
+        "entrance_instructions": {
+          "confidence": "low",
+          "evidence": "Getting-there directions on the lot's listing (paraphrased)",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "On the west side of Washington St between Swan St and Seneca St, with a second entrance on Swan St."
+        },
+        "location": {
+          "confidence": "medium",
+          "evidence": "Directions link on the lot's page",
+          "method": "page_review",
+          "notes": "The operator's map point; the driveway hasn't been surveyed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8111"
+          ],
+          "value": "42.881422,-78.875171,approximate"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "Main & Swan - 270 Washington Street, Buffalo, NY 14203",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8111"
+          ],
+          "value": "Premium Parking P8111 (Main & Swan)"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "Main & Swan - 270 Washington Street, Buffalo, NY 14203",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8111"
+          ],
+          "value": "Premium Parking"
+        },
+        "payment_timing": {
+          "confidence": "medium",
+          "evidence": "Pay in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Premium Parking takes payment ahead or when you park, by license plate.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8111"
+          ],
+          "value": "advance_optional"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Outdoor Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8111"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "10 min walk (0.5 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "10"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$16.49 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $16.49 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=16;max=16;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "premium-p8112-187-franklin": {
+      "fields": {
+        "access": {
+          "confidence": "medium",
+          "evidence": "Reserve Parking in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Sold to the public on the operator's site.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8112"
+          ],
+          "value": "public"
+        },
+        "ada": {
+          "confidence": "medium",
+          "evidence": "Handicap Parking",
+          "method": "page_review",
+          "notes": "The operator lists handicap parking; the number of spaces isn't given.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8112"
+          ],
+          "value": "available"
+        },
+        "address": {
+          "confidence": "medium",
+          "evidence": "Franklin & Pearl - 187 Franklin Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8112"
+          ],
+          "value": "187 Franklin St, Buffalo, NY 14202"
+        },
+        "aliases": {
+          "confidence": "medium",
+          "evidence": "Franklin & Pearl - 187 Franklin Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8112"
+          ],
+          "value": "Franklin & Pearl Lot"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "Franklin & Pearl - 187 Franklin Street, Buffalo, NY 14202; Event Parking; In and Out; Pay Machine (machine does not give change)",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8112"
+          ],
+          "value": "Outdoor event lot on Franklin St, listed by Premium Parking as near Niagara Square and the theaters. In-and-out parking is listed, so you can leave and come back. The pay machine doesn't give change. It's over a 20-minute walk to KeyBank Center. The price varies by event."
+        },
+        "entrance_instructions": {
+          "confidence": "low",
+          "evidence": "Getting-there directions on the lot's listing (paraphrased)",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "There's a second entrance at 330 Pearl St."
+        },
+        "location": {
+          "confidence": "medium",
+          "evidence": "Directions link on the lot's page",
+          "method": "page_review",
+          "notes": "The operator's map point; the driveway hasn't been surveyed.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8112"
+          ],
+          "value": "42.888592,-78.875215,approximate"
+        },
+        "name": {
+          "confidence": "medium",
+          "evidence": "Franklin & Pearl - 187 Franklin Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8112"
+          ],
+          "value": "Premium Parking P8112 (Franklin & Pearl)"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "Franklin & Pearl - 187 Franklin Street, Buffalo, NY 14202",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8112"
+          ],
+          "value": "Premium Parking"
+        },
+        "payment_timing": {
+          "confidence": "medium",
+          "evidence": "Pay in Advance; Pay to Park Now",
+          "method": "page_review",
+          "notes": "Premium Parking takes payment ahead or when you park, by license plate.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8112"
+          ],
+          "value": "advance_optional"
+        },
+        "type": {
+          "confidence": "medium",
+          "evidence": "Outdoor Lot",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "premiumparking-com-p8112"
+          ],
+          "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "21 min walk (0.9 mi)",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "21"
+        }
+      },
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$21.44 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $21.44 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=21;max=21;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
     },
     "premium-p8139-191-scott": {
       "fields": {
@@ -862,12 +3832,26 @@
         "description": {
           "confidence": "medium",
           "evidence": "191 Scott Street Lot (P8139)",
+          "history": [
+            {
+              "confidence": "medium",
+              "evidence": "191 Scott Street Lot (P8139)",
+              "method": "search_snippet",
+              "observedAt": "2026-10-30",
+              "replacedAt": "2026-12-31",
+              "sources": [
+                "premiumparking-com-city-buffalo-hofbruhaus-buffalo"
+              ],
+              "value": "Surface lot on Scott St next to Hofbräuhaus Buffalo, listed by Premium Parking. Event-day rates vary; no fixed event price is published."
+            }
+          ],
           "method": "search_snippet",
           "observedAt": "2026-10-30",
+          "reason": "A price for a Sabres game is now listed separately.",
           "sources": [
             "premiumparking-com-city-buffalo-hofbruhaus-buffalo"
           ],
-          "value": "Surface lot on Scott St next to Hofbräuhaus Buffalo, listed by Premium Parking. Event-day rates vary; no fixed event price is published."
+          "value": "Surface lot on Scott St next to Hofbräuhaus Buffalo, listed by Premium Parking. The price varies by event."
         },
         "name": {
           "confidence": "medium",
@@ -898,9 +3882,32 @@
             "parkwhiz-com-p-buffalo-parking-191-scott-st"
           ],
           "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "10 min walk",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "10"
         }
       },
-      "prices": {}
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$21.70 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $21.70 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=22;max=22;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
     },
     "premium-p8146-199-scott": {
       "fields": {
@@ -938,12 +3945,26 @@
         "description": {
           "confidence": "medium",
           "evidence": "Prime Buffalo location near KeyBank Center, Canalside & Metro Rail",
+          "history": [
+            {
+              "confidence": "medium",
+              "evidence": "Prime Buffalo location near KeyBank Center, Canalside & Metro Rail",
+              "method": "search_snippet",
+              "observedAt": "2026-10-30",
+              "replacedAt": "2026-12-31",
+              "sources": [
+                "premiumparking-com-p8146"
+              ],
+              "value": "Surface lot on Scott St listed by Premium Parking as near KeyBank Center, Canalside and Metro Rail. Event-day rates vary; no fixed event price is published."
+            }
+          ],
           "method": "search_snippet",
           "observedAt": "2026-10-30",
+          "reason": "A price for a Sabres game is now listed separately.",
           "sources": [
             "premiumparking-com-p8146"
           ],
-          "value": "Surface lot on Scott St listed by Premium Parking as near KeyBank Center, Canalside and Metro Rail. Event-day rates vary; no fixed event price is published."
+          "value": "Surface lot on Scott St listed by Premium Parking as near KeyBank Center, Canalside and Metro Rail. The price varies by event."
         },
         "entrance_address": {
           "confidence": "low",
@@ -1006,9 +4027,120 @@
             "premiumparking-com-city-buffalo-hofbruhaus-buffalo"
           ],
           "value": "private_lot"
+        },
+        "walk_minutes": {
+          "confidence": "low",
+          "evidence": "10 min walk",
+          "method": "page_review",
+          "notes": "SpotHero's estimate; not measured by LotLizard.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "10"
         }
       },
-      "prices": {}
+      "prices": {
+        "car|other|lot|2026-27": {
+          "confidence": "medium",
+          "evidence": "$21.70 total including fees, Sabres vs. Hurricanes, Sat Jan 9, 2027",
+          "method": "page_review",
+          "notes": "SpotHero listed it at $21.70 including fees for Sabres vs. Hurricanes on Jan 9, 2027. Other events may cost more or less.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "spothero-com-search"
+          ],
+          "value": "min=22;max=22;vehicle=car;scope=lot;event=other;season=2026-27"
+        }
+      }
+    },
+    "turner-ramp": {
+      "fields": {
+        "access": {
+          "confidence": "high",
+          "evidence": "Night Rate; Weekend Rate; hourly rate",
+          "method": "page_review",
+          "notes": "Public city ramp with hourly, night and weekend rates.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "public"
+        },
+        "address": {
+          "confidence": "high",
+          "evidence": "1 Perkins Dr",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "1 Perkins Dr, Buffalo, NY"
+        },
+        "description": {
+          "confidence": "medium",
+          "evidence": "773 Spaces; clearance 6'5\" and 6 ft at the roof",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "City-owned ramp at 1 Perkins Dr run by Buffalo Civic Auto Ramps, with about 773 spaces. Posted vehicle clearance is 6'5\" (6 ft 5 in) and 6 ft at the roof; taller vehicles won't fit. The walk to the arena hasn't been measured."
+        },
+        "name": {
+          "confidence": "high",
+          "evidence": "Turner Parking Ramp",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "Turner Ramp"
+        },
+        "operator": {
+          "confidence": "high",
+          "evidence": "Buffalo Civic Auto Ramps: Parking Locations",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "Buffalo Civic Auto Ramps (BCAR)"
+        },
+        "ownership": {
+          "confidence": "high",
+          "evidence": "City of Buffalo owned public parking ramps, managed by Buffalo Civic Auto Ramps; The Adam, Augspurger, Fernbach and Turner ramps",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-events"
+          ],
+          "value": "public"
+        },
+        "type": {
+          "confidence": "high",
+          "evidence": "Turner Parking Ramp; 773 Spaces",
+          "method": "page_review",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "garage"
+        }
+      },
+      "prices": {
+        "car|any|lot|": {
+          "confidence": "high",
+          "evidence": "Night Rate - Enter & Exit 5:00 PM - 6:00 AM $7.00 Flat Fee; Weekend Rate - All Day $7.00 Flat Fee",
+          "method": "page_review",
+          "notes": "$7 flat on weekday nights (enter and exit between 5 PM and 6 AM) and all day on weekends. Weekday daytime events are $3 an hour, up to $11. The operator posts different rates for some events.",
+          "observedAt": "2026-12-31",
+          "sources": [
+            "bcarparking-com-parking-locations"
+          ],
+          "value": "min=7;max=7;vehicle=car;scope=lot;event=any"
+        }
+      }
     }
   },
   "slug": "keybank-center",
@@ -1020,12 +4152,26 @@
       "type": "third_party",
       "url": "https://www.arenacapacity.com/?p=8938"
     },
+    "bcarparking-com-events": {
+      "method": "page_review",
+      "name": "Buffalo Civic Auto Ramps: events",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.bcarparking.com/events"
+    },
     "bcarparking-com-locations": {
       "method": "search_snippet",
       "name": "Buffalo Civic Auto Ramps — Locations",
       "retrievedAt": "2026-10-30",
       "type": "operator",
       "url": "https://bcarparking.com/locations"
+    },
+    "bcarparking-com-parking-locations": {
+      "method": "page_review",
+      "name": "Buffalo Civic Auto Ramps: parking locations and rates",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.bcarparking.com/parking-locations/"
     },
     "btpm-org-local-2025-03-11-downtown-parking-ramps-to-get-much-needed-renovations": {
       "method": "search_snippet",
@@ -1076,6 +4222,13 @@
       "type": "third_party",
       "url": "https://en.wikipedia.org/wiki/LECOM_Harborcenter"
     },
+    "eventpass-justpark-com-keybank-center-parking-listings-passes-4d61938e-589c-41d4": {
+      "method": "page_review",
+      "name": "JustPark: KeyBank Center's official parking partner, Sabres vs. Devils, Jan 12, 2027",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://eventpass.justpark.com/keybank-center-parking/listings/passes/4d61938e-589c-41d4-8aa6-61e1d65b2615"
+    },
     "gogriffs-com-facilities-lecom-harborcenter-1": {
       "method": "search_snippet",
       "name": "Canisius Golden Griffins — LECOM Harborcenter",
@@ -1084,9 +4237,9 @@
       "url": "https://gogriffs.com/facilities/lecom-harborcenter/1"
     },
     "keybankcenter-com-plan-your-visit-directions-parking": {
-      "method": "search_snippet",
+      "method": "page_review",
       "name": "KeyBank Center — Directions & Parking",
-      "retrievedAt": "2026-10-30",
+      "retrievedAt": "2026-12-31",
       "type": "official",
       "url": "https://www.keybankcenter.com/plan-your-visit/directions-parking"
     },
@@ -1188,12 +4341,68 @@
       "type": "operator",
       "url": "https://www.premiumparking.com/city/buffalo/keybank-center/sabres-vs-islanders-314"
     },
+    "premiumparking-com-p8002": {
+      "method": "page_review",
+      "name": "Premium Parking: P8002",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.premiumparking.com/P8002"
+    },
+    "premiumparking-com-p8003": {
+      "method": "page_review",
+      "name": "Premium Parking: P8003",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.premiumparking.com/P8003"
+    },
+    "premiumparking-com-p8012": {
+      "method": "page_review",
+      "name": "Premium Parking: P8012",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.premiumparking.com/P8012"
+    },
+    "premiumparking-com-p8013": {
+      "method": "page_review",
+      "name": "Premium Parking: P8013",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.premiumparking.com/P8013"
+    },
+    "premiumparking-com-p8014": {
+      "method": "page_review",
+      "name": "Premium Parking: P8014",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.premiumparking.com/P8014"
+    },
+    "premiumparking-com-p8017": {
+      "method": "page_review",
+      "name": "Premium Parking: P8017",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.premiumparking.com/P8017"
+    },
+    "premiumparking-com-p8018": {
+      "method": "page_review",
+      "name": "Premium Parking: P8018",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.premiumparking.com/P8018"
+    },
     "premiumparking-com-p8019": {
       "method": "search_snippet",
       "name": "Premium Parking — P8019",
       "retrievedAt": "2026-10-30",
       "type": "operator",
       "url": "https://www.premiumparking.com/P8019"
+    },
+    "premiumparking-com-p8021": {
+      "method": "page_review",
+      "name": "Premium Parking: P8021",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.premiumparking.com/P8021"
     },
     "premiumparking-com-p8022": {
       "method": "search_snippet",
@@ -1208,6 +4417,55 @@
       "retrievedAt": "2026-10-30",
       "type": "operator",
       "url": "https://www.premiumparking.com/P8027"
+    },
+    "premiumparking-com-p8048": {
+      "method": "page_review",
+      "name": "Premium Parking: P8048",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.premiumparking.com/P8048"
+    },
+    "premiumparking-com-p8050": {
+      "method": "page_review",
+      "name": "Premium Parking: P8050",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.premiumparking.com/P8050"
+    },
+    "premiumparking-com-p8051": {
+      "method": "page_review",
+      "name": "Premium Parking: P8051",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.premiumparking.com/P8051"
+    },
+    "premiumparking-com-p8052": {
+      "method": "page_review",
+      "name": "Premium Parking: P8052",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.premiumparking.com/P8052"
+    },
+    "premiumparking-com-p8053": {
+      "method": "page_review",
+      "name": "Premium Parking: P8053",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.premiumparking.com/P8053"
+    },
+    "premiumparking-com-p8111": {
+      "method": "page_review",
+      "name": "Premium Parking: P8111",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.premiumparking.com/P8111"
+    },
+    "premiumparking-com-p8112": {
+      "method": "page_review",
+      "name": "Premium Parking: P8112",
+      "retrievedAt": "2026-12-31",
+      "type": "operator",
+      "url": "https://www.premiumparking.com/P8112"
     },
     "premiumparking-com-p8146": {
       "method": "search_snippet",
@@ -1236,6 +4494,13 @@
       "retrievedAt": "2026-10-30",
       "type": "third_party",
       "url": "https://spothero.com/facility/111791/199-scott-st-parking"
+    },
+    "spothero-com-search": {
+      "method": "page_review",
+      "name": "SpotHero: parking for Sabres vs. Hurricanes, Jan 9, 2027",
+      "retrievedAt": "2026-12-31",
+      "type": "third_party",
+      "url": "https://spothero.com/search?kind=event&id=1391245"
     },
     "thestadiumreviews-com-parking-keybank-center": {
       "method": "search_snippet",

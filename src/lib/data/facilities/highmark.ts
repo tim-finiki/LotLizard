@@ -185,6 +185,22 @@ function dibsWalk(minutes: number, miles: string) {
   return fact(minutes, "low", ["dibs-jets"], `DIBS's estimate for ${miles} miles to the stadium; not measured by LotLizard.`);
 }
 
+/** The same DIBS listings, read again on 2026-12-31 for the lots added that day. */
+const DIBS_1231_ACCESS = fact<AccessLevel>("public", "medium", ["dibs-jets-1231"], "Anyone can reserve it on DIBS.");
+const DIBS_1231_ATTRIBUTION = attr("medium", ["dibs-jets-1231"], "Host's listing on DIBS; not field-verified by LotLizard.");
+const DIBS_1231_PAYMENT: PaymentPolicy = { ...DIBS_PAYMENT, reportedAt: "2026-12-31", attribution: attr("medium", ["dibs-jets-1231"]) };
+const DIBS_1231_NO_TAILGATE_INFO = fact<boolean | "unknown">("unknown", "unverified", ["lotlizard-editorial"], "The listing doesn't say.");
+function dibsJets1231(lot: string, amount: number): PriceObservation {
+  return {
+    ...dibsJets(lot, amount),
+    observedAt: "2026-12-31",
+    attribution: attr("medium", ["dibs-jets-1231"], "This lot's own listed price for one game."),
+  };
+}
+function dibsWalk1231(minutes: number, miles: string) {
+  return fact(minutes, "low", ["dibs-jets-1231"], `DIBS's estimate for ${miles} miles to the stadium; not measured by LotLizard.`);
+}
+
 function wingsPrice(vehicle: "car" | "rv" | "bus" | "limo", amount: number, paymentNotes: string): PriceObservation {
   return {
     id: `wings-meeting-place-2026-${vehicle}`,
@@ -785,5 +801,131 @@ export const HIGHMARK_FACILITIES: ParkingFacility[] = [
     vehicleTypes: ["car"],
     booking: { url: "https://spothero.com/destination/buffalo/highmark-stadium-parking", partner: "SpotHero", isAffiliate: false },
     attribution: attr("medium", ["spothero-wildcard"], "SpotHero listing with the host's own notes."),
+  },
+  {
+    id: "highmark-big-tree-lot",
+    slug: "big-tree-lot-p8135",
+    venueId: VENUE_ID,
+    name: "Big Tree Lot (Premium Parking P8135)",
+    type: "private_lot",
+    operator: "Premium Parking",
+    access: fact<AccessLevel>("public", "medium", ["premium-p8135"], "Sold to the public on the operator's site."),
+    address: "4297 Abbott Rd, Orchard Park, NY 14127",
+    description:
+      "Event lot on Abbott Rd that Premium Parking sells in advance or when you park, by license plate. The operator doesn't publish a game price; it shows when you book. Not pinned until the vehicle entrance is confirmed.",
+    prices: [],
+    payment: {
+      accepted: [],
+      notAccepted: ["cash"],
+      timing: "advance_optional",
+      reportedAt: "2026-12-31",
+      notes: "Premium Parking lists the lot as cashless. Book ahead or pay when you park; which cards or apps are taken isn't stated.",
+      attribution: attr("medium", ["premium-p8135"]),
+    },
+    amenities: fact<ParkingFacility["amenities"]["value"]>([], "unverified", ["lotlizard-editorial"]),
+    tailgating: { allowed: fact<boolean | "unknown">("unknown", "unverified", ["lotlizard-editorial"], "The operator's page doesn't say.") },
+    exit: {},
+    vehicleTypes: ["car"],
+    booking: { url: "https://www.premiumparking.com/P8135", partner: "Premium Parking", isAffiliate: false },
+    attribution: attr("medium", ["premium-p8135"], "Operator's own page; not field-verified by LotLizard."),
+  },
+  {
+    id: "highmark-parkorchard-stadium-mobil",
+    slug: "parkorchard-stadium-mobil",
+    venueId: VENUE_ID,
+    name: "ParkOrchard (Stadium Mobil)",
+    type: "private_lot",
+    access: DIBS_1231_ACCESS,
+    address: "3856 Southwestern Blvd, Orchard Park, NY 14127",
+    description:
+      "Paved, bookable lot at the Stadium Mobil on Southwestern Blvd, with a restroom, lights and security cameras per its listing. The host lists four exits and says cars aren't blocked in. Opens 5 hours before kickoff and closes 2 hours after the game. Not pinned until the vehicle entrance is confirmed.",
+    walkMinutes: dibsWalk1231(7, "0.4"),
+    prices: [dibsJets1231("parkorchard-stadium-mobil", 100)],
+    payment: DIBS_1231_PAYMENT,
+    amenities: fact<ParkingFacility["amenities"]["value"]>(["lighting", "security", "paved", "tailgate_area"], "medium", ["dibs-jets-1231"], "Listed as well lit and paved, with security cameras and tailgating allowed."),
+    features: {
+      restrooms: { state: "available", reportedAt: "2026-12-31", notes: "Per the host's listing.", attribution: attr("medium", ["dibs-jets-1231"]) },
+    },
+    tailgating: { allowed: fact<boolean | "unknown">(true, "medium", ["dibs-jets-1231"], "The listing says tailgating is allowed.") },
+    exit: { notes: "The host lists four exits and says no car is blocked in." },
+    vehicleTypes: ["car"],
+    booking: DIBS_BOOKING,
+    attribution: DIBS_1231_ATTRIBUTION,
+  },
+  {
+    id: "highmark-red-zone-cash-lot",
+    slug: "red-zone-cash-lot",
+    venueId: VENUE_ID,
+    name: "Cash lot beside the Red Zone tailgate",
+    type: "private_lot",
+    access: fact<AccessLevel>("public", "medium", ["gameday-hospitality"], "Described as a cash lot with spots available per car."),
+    address: "3904 Abbott Rd, Orchard Park, NY 14127",
+    addressAttribution: attr("low", ["gameday-hospitality"], "This is the tailgate's address; the lot is next to it."),
+    description:
+      "Cash-only lot next to Gameday Hospitality's Buffalo Red Zone tailgate on Abbott Rd, beside the stadium property. The tailgate company says parking there sells out quickly on game day. Who runs the lot isn't stated. Not pinned until the vehicle entrance is confirmed.",
+    prices: [
+      {
+        id: "red-zone-cash-lot-2026-car",
+        min: 60,
+        max: 60,
+        vehicle: "car",
+        eventKind: "nfl_regular",
+        season: "2026",
+        observedAt: "2026-12-31",
+        paymentNotes: "$60 per car, cash only, with an extra fee for larger vehicles, per the tailgate company next door.",
+        attribution: attr("medium", ["gameday-hospitality"], "Published by the neighboring tailgate company for the 2026-27 season, not by the lot itself."),
+      },
+    ],
+    payment: {
+      accepted: ["cash"],
+      reportedAt: "2026-12-31",
+      notes: "Cash only, per the tailgate company next door.",
+      attribution: attr("medium", ["gameday-hospitality"]),
+    },
+    amenities: fact<ParkingFacility["amenities"]["value"]>([], "unverified", ["lotlizard-editorial"]),
+    tailgating: { allowed: fact<boolean | "unknown">("unknown", "unverified", ["lotlizard-editorial"], "The page covers the ticketed tailgate next door, not tailgating in this lot.") },
+    exit: {},
+    vehicleTypes: ["car"],
+    attribution: attr("medium", ["gameday-hospitality"], "Described by the tailgate company next door; not field-verified by LotLizard."),
+  },
+  {
+    id: "highmark-chadams-garage",
+    slug: "chadams-bills-garage",
+    venueId: VENUE_ID,
+    name: "Chadams Bills Garage Bar House",
+    type: "residential",
+    access: DIBS_1231_ACCESS,
+    description:
+      "Home driveway on a side street near the stadium, with lights and security cameras per its listing. The host does double-park cars, so you may have to wait to leave. DIBS listed it at $38 before fees for the Jan 10, 2027 Jets game, sold out as of Dec 31, 2026. The booking page gives the exact address.",
+    walkMinutes: dibsWalk1231(14, "0.6"),
+    // Sold out for the only game listed, so the price stays in the text: in `prices` it would rank as a bookable lot.
+    prices: [],
+    payment: DIBS_1231_PAYMENT,
+    amenities: fact<ParkingFacility["amenities"]["value"]>(["lighting", "security"], "medium", ["dibs-jets-1231"], "Listed as well lit with security cameras."),
+    tailgating: { allowed: DIBS_1231_NO_TAILGATE_INFO },
+    exit: { notes: "The host says cars are double-parked." },
+    vehicleTypes: ["car"],
+    booking: DIBS_BOOKING,
+    attribution: DIBS_1231_ATTRIBUTION,
+  },
+  {
+    id: "highmark-lisas-lot",
+    slug: "lisas-lot",
+    venueId: VENUE_ID,
+    name: "Lisa's Lot",
+    type: "residential",
+    access: DIBS_1231_ACCESS,
+    description:
+      "Home driveway on a side street near the stadium. The host says a car may be parked in front of yours, so you may have to wait to leave. DIBS listed it at $30 before fees for the Jan 10, 2027 Jets game, sold out as of Dec 31, 2026. The booking page gives the exact address.",
+    walkMinutes: dibsWalk1231(14, "0.6"),
+    // Sold out, so no ranked price: see Chadams above.
+    prices: [],
+    payment: DIBS_1231_PAYMENT,
+    amenities: fact<ParkingFacility["amenities"]["value"]>([], "unverified", ["lotlizard-editorial"]),
+    tailgating: { allowed: DIBS_1231_NO_TAILGATE_INFO },
+    exit: { notes: "The host says a car may be parked in front of yours." },
+    vehicleTypes: ["car"],
+    booking: DIBS_BOOKING,
+    attribution: DIBS_1231_ATTRIBUTION,
   },
 ];

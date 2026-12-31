@@ -58,7 +58,7 @@ export function venueHighlights(profile: VenueProfile, venue: Venue, facilities:
     const mappedGarages = garages.filter((f) => f.location).length;
     if (mappedGarages) out.push(`Estimated walk from ${plural(mappedGarages, "mapped ramp")}`);
     // Only confirmed facts make a headline; weaker ones stay on the venue page with their confidence.
-    const accessible = facilities.filter((f) => f.features?.ada?.state === "available" && factState({ value: null, attribution: f.features.ada.attribution }) === "confirmed").length;
+    const accessible = garages.filter((f) => f.features?.ada?.state === "available" && factState({ value: null, attribution: f.features.ada.attribution }) === "confirmed").length;
     if (accessible) out.push(`Accessible parking confirmed at ${plural(accessible, "ramp")}`);
     const transit = (venue.transit ?? []).filter((t) => factState({ value: null, attribution: t.attribution }) === "confirmed");
     if (transit.length) out.push(`Transit: ${transit.map((t) => t.name).join(", ")}`);

@@ -131,7 +131,7 @@ describe("Highmark payment data", () => {
   it("only claims methods that a source reports", () => {
     const claims = Object.fromEntries(HIGHMARK_FACILITIES.filter((f) => f.payment?.accepted.length).map((f) => [f.slug, f.payment!.accepted]));
     // Snapshot of every accepted-method claim in the pilot; changing it must be a deliberate, sourced edit.
-    expect(claims).toEqual({ "hammers-lot": ["cash", "venmo"], "nfta-game-day-express": ["cash", "other"], "lot-50-pilger-pl": ["card", "paypal", "mobile_wallet"] });
+    expect(claims).toEqual({ "hammers-lot": ["cash", "venmo"], "nfta-game-day-express": ["cash", "other"], "lot-50-pilger-pl": ["card", "paypal", "mobile_wallet"], "red-zone-cash-lot": ["cash"] });
     for (const f of HIGHMARK_FACILITIES) {
       if (!f.payment?.accepted.length) continue;
       expect(f.payment.attribution.sourceIds.some((id) => id !== "lotlizard-editorial")).toBe(true);
@@ -140,7 +140,7 @@ describe("Highmark payment data", () => {
 
   it("filters by method with OR matching and hides unknowns", () => {
     expect(slugs(filter({ methods: ["venmo"] }))).toEqual(["hammers-lot"]);
-    expect(slugs(filter({ methods: ["cash", "venmo"] }))).toEqual(["hammers-lot", "nfta-game-day-express"]);
+    expect(slugs(filter({ methods: ["cash", "venmo"] }))).toEqual(["hammers-lot", "nfta-game-day-express", "red-zone-cash-lot"]);
     // Only the SpotHero listing shows PayPal, and nobody is documented to take Zelle; nothing is assumed.
     expect(slugs(filter({ methods: ["paypal"] }))).toEqual(["lot-50-pilger-pl"]);
     expect(slugs(filter({ methods: ["zelle"] }))).toEqual([]);

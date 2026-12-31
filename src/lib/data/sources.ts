@@ -9,6 +9,7 @@ const SNIPPET = "Reviewed via search results 2026-10-29; direct page re-check pe
 const SNIPPET_1030 = "Reviewed via search results 2026-10-30; direct page re-check pending.";
 const DIRECT_1221 = "Page read directly 2026-12-21.";
 const DIRECT_1221_OPERATOR = "Page read directly 2026-12-21. Operator's own claims; not field-verified by LotLizard.";
+const DIRECT_1231 = "Page read directly 2026-12-31. Operator's own claims; not field-verified by LotLizard.";
 const DIRECT_1030 = "Page read directly 2026-10-30. Operator's own claims; not field-verified by LotLizard.";
 
 export const SOURCES: DataSource[] = [
@@ -46,6 +47,7 @@ export const SOURCES: DataSource[] = [
   { id: "prked-lions", type: "third_party", name: "Prked — Bills vs. Lions parking (2026-09-17)", url: "https://prked.com/bills-vs-lions-parking-highmark-stadium-09-17-2026", retrievedAt: "2026-09-17" },
   { id: "prked-patriots", type: "third_party", name: "Prked — Bills vs. Patriots parking (2026-10-04)", url: "https://prked.com/bills-vs-patriots-parking-highmark-stadium-10-04-2026", retrievedAt: "2026-10-04" },
   { id: "dibs-jets", type: "third_party", name: "DIBS — New York Jets vs Buffalo Bills parking listings", url: "https://www.dibs-parking.com/event/2027-01-10-new-york-jets-vs-buffalo-bills-highmark-stadium", retrievedAt: "2026-12-21", notes: "Listings read directly 2026-12-21. Hosts' own claims; prices and availability change." },
+  { id: "dibs-jets-1231", type: "third_party", name: "DIBS — New York Jets vs Buffalo Bills parking listings", url: "https://www.dibs-parking.com/event/2027-01-10-new-york-jets-vs-buffalo-bills-highmark-stadium", retrievedAt: "2026-12-31", notes: "Listings read directly 2026-12-31. Hosts' own claims; prices and availability change." },
   { id: "spothero-wildcard", type: "third_party", name: "SpotHero — Highmark Stadium parking", url: "https://spothero.com/destination/buffalo/highmark-stadium-parking", retrievedAt: "2026-12-21", notes: "Listing read directly 2026-12-21 for a possible Jan 17, 2027 wild-card game. Host's own claims; prices and availability change." },
   { id: "tickpick-tailgate", type: "third_party", name: "TickPick — Buffalo Bills tailgate guide", url: "https://www.tickpick.com/blog/buffalo-bills-tailgate-guide/", retrievedAt: "2026-12-21" },
   { id: "ticketmaster-blog", type: "third_party", name: "Ticketmaster blog — Step inside Highmark Stadium", url: "https://blog.ticketmaster.com/step-inside-highmark-stadium-orchard-park-ny/", retrievedAt: "2026-10-29" },
@@ -53,6 +55,8 @@ export const SOURCES: DataSource[] = [
   { id: "wikipedia-2026-season", type: "third_party", name: "Wikipedia — 2026 Buffalo Bills season", url: "https://en.wikipedia.org/wiki/2026_Buffalo_Bills_season", retrievedAt: "2026-12-21" },
   { id: "latlong-highmark", type: "third_party", name: "LatLong.net — New Highmark Stadium coordinates", url: "https://www.latlong.net/place/new-highmark-stadium-new-york-34252.html", retrievedAt: "2026-10-29" },
   { id: "coparking-yellowbrick", type: "third_party", name: "CoParking listing — Yellow Brick Parking", url: "https://coparking.ch/en/United-States/parking/73055", retrievedAt: "2026-10-29" },
+  { id: "premium-p8135", type: "operator", name: "Premium Parking — P8135 Big Tree Lot", url: "https://www.premiumparking.com/P8135", retrievedAt: "2026-12-31", notes: DIRECT_1231 },
+  { id: "gameday-hospitality", type: "operator", name: "Gameday Hospitality — Buffalo Red Zone tailgate", url: "https://www.gamedayhospitality.com/buffalo-red-zone-pre-game-tailgate-experience/", retrievedAt: "2026-12-31", notes: DIRECT_1231 },
   { id: "facebook-gorilla", type: "operator", name: "Gorilla Parking (4177 Abbott Rd) — Facebook page", url: "https://www.facebook.com/4177AbbottRoad/", retrievedAt: "2026-10-29" },
 
   // Private lots (2026-10-30). Operator pages count as the lot's own public advertising.
