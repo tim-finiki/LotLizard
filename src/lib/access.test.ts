@@ -228,35 +228,74 @@ describe("published ownership and access data", () => {
     // Official passes are prepay-only (medium), so they're also "reservation required".
     expect(visible("highmark-stadium", p({ access: ["pass_required"], reservation: ["required"] }))).toEqual(officialPass);
     // Hammer's Lot is reported pay-on-arrival from a single low-confidence listing, so it isn't confirmed.
-    // The Bills sell ADA parking on arrival.
-    expect(visible("highmark-stadium", p({ reservation: ["not_required"] }))).toEqual(["blue-ada-lot", "white-ada-lot"]);
+    // The Bills sell ADA parking on arrival, and Premium Parking takes payment ahead or when you park.
+    expect(visible("highmark-stadium", p({ reservation: ["not_required"] }))).toEqual(["big-tree-lot-p8135", "blue-ada-lot", "white-ada-lot"]);
   });
 
-  it("KeyBank Center: garages vs surface lot, city ramp publicly owned, disputed ownership left unconfirmed", () => {
+  it("KeyBank Center: garages vs surface lot, city ramps publicly owned, disputed ownership left unconfirmed", () => {
     expect(visible("keybank-center", p({ access: ["public"] }))).toEqual([
+      "100-pearl-st-lot",
+      "33-scott-st-lot",
+      "58-pearl-st-lot",
       "adam-ramp",
+      "augspurger-ramp",
+      "fernbach-ramp",
       "keybank-center-ramp",
       "keybank-center-surface-lot",
       "lecom-harborcenter-ramp",
+      "premium-p8002-79-pearl",
+      "premium-p8003-437-washington",
       "premium-p8011-26-mississippi",
+      "premium-p8012-24-s-elmwood",
+      "premium-p8013-bingham-church",
+      "premium-p8014-150-bingham",
+      "premium-p8017-80-church",
+      "premium-p8018-160-court",
       "premium-p8019-64-exchange",
+      "premium-p8021-aud-lot-1",
       "premium-p8022-commercial-perry",
       "premium-p8027-155-washington",
+      "premium-p8048-139-scott",
+      "premium-p8050-112-lower-terrace",
+      "premium-p8051-65-lower-terrace",
+      "premium-p8052-15-exchange",
+      "premium-p8053-20-wilkeson",
+      "premium-p8111-270-washington",
+      "premium-p8112-187-franklin",
       "premium-p8139-191-scott",
       "premium-p8146-199-scott",
+      "turner-ramp",
     ]);
-    // Premium Parking's lots are operator-listed surface lots; their ownership isn't published.
+    // The private lots are listed by their operators or on SpotHero; their ownership isn't published.
     expect(visible("keybank-center", p({ form: ["surface"] }))).toEqual([
+      "100-pearl-st-lot",
+      "33-scott-st-lot",
+      "58-pearl-st-lot",
       "keybank-center-surface-lot",
+      "premium-p8002-79-pearl",
+      "premium-p8003-437-washington",
       "premium-p8011-26-mississippi",
+      "premium-p8012-24-s-elmwood",
+      "premium-p8013-bingham-church",
+      "premium-p8014-150-bingham",
+      "premium-p8017-80-church",
+      "premium-p8018-160-court",
       "premium-p8019-64-exchange",
+      "premium-p8021-aud-lot-1",
       "premium-p8022-commercial-perry",
       "premium-p8027-155-washington",
+      "premium-p8048-139-scott",
+      "premium-p8050-112-lower-terrace",
+      "premium-p8051-65-lower-terrace",
+      "premium-p8052-15-exchange",
+      "premium-p8053-20-wilkeson",
+      "premium-p8111-270-washington",
+      "premium-p8112-187-franklin",
       "premium-p8139-191-scott",
       "premium-p8146-199-scott",
     ]);
-    expect(visible("keybank-center", p({ access: ["public"], form: ["garage"] }))).toEqual(["adam-ramp", "keybank-center-ramp", "lecom-harborcenter-ramp"]);
-    expect(visible("keybank-center", p({ owner: ["public"], form: ["garage"] }))).toEqual(["adam-ramp"]);
+    expect(visible("keybank-center", p({ access: ["public"], form: ["garage"] }))).toEqual(["adam-ramp", "augspurger-ramp", "fernbach-ramp", "keybank-center-ramp", "lecom-harborcenter-ramp", "turner-ramp"]);
+    expect(visible("keybank-center", p({ owner: ["public"], form: ["garage"] }))).toEqual(["adam-ramp", "augspurger-ramp", "fernbach-ramp", "turner-ramp"]);
     expect(visible("keybank-center", p({ owner: ["venue"] }))).toEqual(["keybank-center-surface-lot"]);
     expect(visible("keybank-center", p({ owner: ["private"] }))).toEqual([]);
     const oneSeneca = at("keybank-center").find((f) => f.slug === "one-seneca-ramp")!;

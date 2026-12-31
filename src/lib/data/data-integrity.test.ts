@@ -44,14 +44,17 @@ describe("Highmark private lots", () => {
   const privateLots = HIGHMARK_FACILITIES.filter((f) => f.type === "private_lot");
   const sourceType = new Map(SOURCES.map((s) => [s.id, s.type]));
 
-  it("lists the nine published private lots", () => {
+  it("lists the twelve published private lots", () => {
     expect(privateLots.map((f) => f.slug).sort()).toEqual([
       "abbott-rd-parking",
       "big-g-lot",
+      "big-tree-lot-p8135",
       "buffalo-premier",
       "dannys-south",
       "gorilla-parking",
       "hammers-lot",
+      "parkorchard-stadium-mobil",
+      "red-zone-cash-lot",
       "wings-meeting-place",
       "yellow-brick-parking",
       "yellow-brick-parking-lot-2",
@@ -89,7 +92,7 @@ describe("Highmark private lots", () => {
 
   it("lists home driveways without a street address, but with a link to book", () => {
     const homes = HIGHMARK_FACILITIES.filter((f) => f.type === "residential");
-    expect(homes.map((f) => f.slug).sort()).toEqual(["5156-lot", "bruces-lot", "dans-lot", "lot-50-pilger-pl"]);
+    expect(homes.map((f) => f.slug).sort()).toEqual(["5156-lot", "bruces-lot", "chadams-bills-garage", "dans-lot", "lisas-lot", "lot-50-pilger-pl"]);
     for (const f of homes) {
       expect(f.address, f.slug).toBeUndefined();
       expect(f.location, f.slug).toBeUndefined();
@@ -106,6 +109,27 @@ describe("Highmark private lots", () => {
         expect(p.observedAt, slug).toBe("2026-12-21");
         expect(p.attribution.confidence, slug).toBe("medium");
       }
+    }
+  });
+
+  it("doesn't pin the lots added from 2026-12-31 research, and dates and sources every price", () => {
+    const prices: Record<string, number[]> = {};
+    for (const slug of ["big-tree-lot-p8135", "parkorchard-stadium-mobil", "red-zone-cash-lot", "chadams-bills-garage", "lisas-lot"]) {
+      const f = HIGHMARK_FACILITIES.find((x) => x.slug === slug)!;
+      expect(f.location, slug).toBeUndefined();
+      expect(f.exit.rating, slug).toBeUndefined();
+      prices[slug] = f.prices.map((p) => p.min);
+      for (const p of f.prices) {
+        expect(p.observedAt, slug).toBe("2026-12-31");
+        expect(p.attribution.confidence, slug).toBe("medium");
+      }
+    }
+    // No operator price for Big Tree, and the two sold-out driveways keep their price in the text.
+    expect(prices).toEqual({ "big-tree-lot-p8135": [], "parkorchard-stadium-mobil": [100], "red-zone-cash-lot": [60], "chadams-bills-garage": [], "lisas-lot": [] });
+    for (const [slug, amount] of [["chadams-bills-garage", "$38"], ["lisas-lot", "$30"]]) {
+      const f = HIGHMARK_FACILITIES.find((x) => x.slug === slug)!;
+      expect(f.description, slug).toContain(`${amount} before fees`);
+      expect(f.description, slug).toMatch(/sold out as of Dec 31, 2026/);
     }
   });
 
